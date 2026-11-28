@@ -9,12 +9,13 @@
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/article-prose.css') }}">
+    @stack('styles')
     <script src="{{ asset('js/lucide.min.js') }}"></script>
     @if(!empty($headAnalyticsCode))
         {!! $headAnalyticsCode !!}
     @endif
 </head>
-<body class="bg-white">
+<body class="bg-white @yield('bodyClass')">
     @include('site.partials.header')
     <main>
         @yield('content')

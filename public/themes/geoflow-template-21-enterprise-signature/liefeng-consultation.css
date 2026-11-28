@@ -1,0 +1,57 @@
+body.lf-form-page { min-height: 100vh; background: #08090a; color: #f1f2f0; }
+.lf-form-page .site-header { background: #0b0c0d; border-color: #2b2e30; }
+.lf-form-page .site-header a,
+.lf-form-page .site-header button { color: #c6cbc7; }
+.lf-form-page .site-header a:hover,
+.lf-form-page .site-header button:hover { color: #fff; }
+.lf-form-page .site-header .text-gray-900 { color: #f0f1ef; }
+.lf-form-page .site-header .bg-teal-700 { background: #e7e9e7; color: #101213; }
+.lf-form-page .site-header .bg-teal-700:hover { background: #fff; color: #101213; }
+.lf-form-page .site-header #categoryDropdownMenu,
+.lf-form-page .site-header #mobileMenu { background: #171a1b; border-color: #383c3d; }
+.lf-form-page .site-header #categoryDropdownMenu a:hover { background: #262a2b; }
+.lf-form-page .site-header .mobile-menu-toggle:hover { background: #25292a; }
+
+.lf-form-page main { min-height: calc(100vh - 64px); background: radial-gradient(circle at 15% 28%, #1a1d1f, #08090a 43%); }
+.lf-form-shell { display: grid; width: min(calc(100% - 48px), 1200px); grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: clamp(40px, 7vw, 115px); margin: 0 auto; padding: clamp(65px, 8vw, 120px) 0; }
+.lf-form-intro { padding-top: 34px; }
+.lf-form-intro > span { color: #aab0ac; font-size: 11px; font-weight: 750; letter-spacing: .2em; }
+.lf-form-intro h1 { margin: 33px 0 25px; color: #f3f4f2; font-size: clamp(44px, 4.1vw, 62px); font-weight: 610; line-height: 1.2; letter-spacing: -.07em; }
+.lf-form-intro p { max-width: 500px; color: #abb1ac; font-size: 16px; line-height: 1.9; }
+.lf-form-intro > a { display: inline-flex; align-items: center; gap: 9px; margin-top: 32px; color: #e3e6e2; font-size: 14px; text-decoration: none; }
+.lf-form-intro > a:hover { color: #fff; }
+.lf-form-intro > a svg { width: 17px; height: 17px; }
+.lf-form-panel { position: relative; }
+.lf-form-panel::before { position: absolute; z-index: 0; inset: -18px 18px 18px -18px; border: 1px solid #343839; content: ""; pointer-events: none; }
+.lf-form-page .geo-lead-form { position: relative; z-index: 1; padding: clamp(27px, 4vw, 46px); border: 1px solid #3a3e3e; border-radius: 2px; background: #181b1c; box-shadow: 0 35px 100px rgba(0,0,0,.25); }
+.lf-form-page .geo-lead-form h2 { color: #f3f4f2; font-size: 25px; font-weight: 650; letter-spacing: -.035em; }
+.lf-form-page .geo-lead-form p.text-gray-600 { color: #a7aea9; }
+.lf-form-page .geo-lead-form label { color: #d8ddda; }
+.lf-form-page .geo-lead-form input:not([type="checkbox"]),
+.lf-form-page .geo-lead-form select,
+.lf-form-page .geo-lead-form textarea { min-height: 43px; border: 1px solid #454a49; border-radius: 2px; background: #0e1011; color: #f2f3f0; box-shadow: none; }
+.lf-form-page .geo-lead-form input:focus,
+.lf-form-page .geo-lead-form select:focus,
+.lf-form-page .geo-lead-form textarea:focus { border-color: #d9ddda; outline: 2px solid #d9ddda; outline-offset: 2px; }
+.lf-form-page .geo-lead-form select option { background: #16191a; color: #f1f2ef; }
+.lf-form-page .geo-lead-form input[type="checkbox"] { accent-color: #e4e7e3; }
+.lf-form-page .geo-lead-form button[type="submit"] { min-height: 48px; border-radius: 999px; background: #e6e8e6; color: #101213; }
+.lf-form-page .geo-lead-form button[type="submit"]:hover { background: #fff; }
+.lf-form-page .geo-lead-form .text-red-500,
+.lf-form-page .geo-lead-form .text-red-600 { color: #efaaa8; }
+.lf-form-page .geo-lead-form .bg-emerald-50 { border-color: #51735e; background: #23372a; color: #dcebdc; }
+.lf-form-page footer { margin-top: 0; border-color: #303435; background: #111314; }
+.lf-form-page footer p,
+.lf-form-page footer a { color: #9ca39e; }
+.lf-form-page footer a:hover { color: #fff; }
+
+@media (max-width: 820px) {
+    .lf-form-shell { grid-template-columns: 1fr; gap: 54px; }
+    .lf-form-intro { padding-top: 0; }
+}
+@media (max-width: 520px) {
+    .lf-form-shell { width: min(calc(100% - 36px), 1200px); padding-block: 64px 80px; }
+    .lf-form-intro h1 { font-size: clamp(42px, 11vw, 56px); }
+    .lf-form-panel::before { inset: -10px 10px 10px -10px; }
+    .lf-form-page .geo-lead-form { padding: 25px; }
+}

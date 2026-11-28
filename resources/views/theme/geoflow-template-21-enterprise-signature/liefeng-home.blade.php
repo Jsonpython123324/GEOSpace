@@ -6,30 +6,44 @@
 
 <section class="lf-hero">
     <div class="lf-hero__texture" aria-hidden="true"></div>
+    <div class="lf-orbit" aria-hidden="true">
+        <div class="lf-orbit__halo"></div>
+        <div class="lf-orbit__card lf-orbit__card--source">
+            <span class="lf-orbit__micro">01 / VERIFIED SOURCE</span>
+            <strong>品牌事实<br>档案</strong>
+            <div class="lf-orbit__source-lines"><i></i><i></i><i></i><i></i></div>
+            <small>BZ LIEFENG · GEO</small>
+        </div>
+        <div class="lf-orbit__card lf-orbit__card--matrix">
+            <span class="lf-orbit__micro">KNOWLEDGE / 02</span>
+            <div class="lf-orbit__matrix-art"><i></i><i></i><i></i></div>
+            <strong>知识有结构</strong>
+        </div>
+        <div class="lf-orbit__card lf-orbit__card--question">
+            <span class="lf-orbit__micro">03 / USER INTENT</span>
+            <strong>人们真正<br>在问什么？</strong>
+            <span class="lf-orbit__question-mark">？</span>
+        </div>
+        <div class="lf-orbit__card lf-orbit__card--signal">
+            <span class="lf-orbit__micro">04 / OBSERVATION</span>
+            <div class="lf-orbit__signal-art"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <strong>持续观察变化</strong>
+            <small>提及 · 引用 · 访问 · 咨询</small>
+        </div>
+        <div class="lf-orbit__card lf-orbit__card--index"><span>LF</span><small>INFORMATION<br>HAS A PLACE.</small></div>
+    </div>
     <div class="ent-shell lf-hero__grid">
         <div class="lf-hero__copy">
             <div class="lf-hero__eyebrow"><span class="lf-hero__eyebrow-line" aria-hidden="true"></span><span>BZ LIEFENG / GEO STUDIO</span></div>
             <p class="lf-hero__overline">品牌信息工程 · 生成式搜索可见性</p>
-            <h1>让品牌信息<br><em>有坐标，</em><br>让每一次引用<br><em>有依据。</em></h1>
+            <h1>让品牌信息<br><em>有坐标。</em></h1>
+            <p class="lf-hero__statement">让每一次引用，都有依据。</p>
             <p class="lf-lead">猎风 GEO 将分散的品牌事实，组织成可理解、可引用、可持续更新的知识空间。以诊断、内容工程与持续复盘，建立值得信任的 AI 搜索存在感。</p>
             <div class="lf-actions">
                 <a class="lf-button lf-button--solid" href="#contact">讨论你的品牌 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
                 <a class="lf-button lf-button--outline" href="#services">探索服务路径 <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
             </div>
             <p class="lf-hero__note"><span aria-hidden="true">✳</span> 以可核实的信息为基础，不承诺特定模型的固定排名。</p>
-        </div>
-        <div class="lf-scene" role="img" aria-label="以品牌事实为中心，连接知识资产、内容分发与持续复盘的空间示意图">
-            <div class="lf-scene__grid" aria-hidden="true"></div>
-            <div class="lf-scene__ring lf-scene__ring--outer" aria-hidden="true"></div>
-            <div class="lf-scene__ring lf-scene__ring--inner" aria-hidden="true"></div>
-            <div class="lf-scene__cross lf-scene__cross--top" aria-hidden="true"></div>
-            <div class="lf-scene__cross lf-scene__cross--bottom" aria-hidden="true"></div>
-            <div class="lf-scene__core"><span>TRUSTED SOURCE / 00</span><strong>品牌事实源</strong><small>可核验 · 可追溯 · 可更新</small></div>
-            <div class="lf-scene__node lf-scene__node--one"><span>01 / DISCOVER</span><strong>目标问题</strong><small>识别真实需求</small></div>
-            <div class="lf-scene__node lf-scene__node--two"><span>02 / STRUCTURE</span><strong>知识资产</strong><small>建立统一口径</small></div>
-            <div class="lf-scene__node lf-scene__node--three"><span>03 / PUBLISH</span><strong>内容与分发</strong><small>连接公开渠道</small></div>
-            <div class="lf-scene__node lf-scene__node--four"><span>04 / MEASURE</span><strong>信号与复盘</strong><small>观察实际变化</small></div>
-            <div class="lf-scene__caption"><span>FIG. 01</span><span>猎风 GEO · 品牌知识空间</span></div>
         </div>
     </div>
     <div class="ent-shell lf-hero__principles" aria-label="猎风 GEO 工作原则">
