@@ -2,13 +2,13 @@
 
 > Languages: [简体中文](../../README.md) | [English](README_en.md) | [日本語](README_ja.md) | [Español](README_es.md) | [Русский](README_ru.md) | [Português (BR)](README_pt_BR.md)
 
-## 60秒でわかるGEOFlow
+## 40秒でわかるGEOSpaceとBZ LieFeng
 
-信頼できるナレッジからAIコンテンツ制作、品質チェック、人によるレビュー、複数サイトへの配信まで、GEOFlowの運用フローを紹介します。
+ブランドの事実を記事にまとめ、確認・配信・振り返りまで進める猟風チームの方法を紹介します。
 
-https://github.com/user-attachments/assets/8dbbf34e-e9c1-4139-977a-8e78394e34d9
+https://github.com/user-attachments/assets/ac1fc130-1287-43f4-8a6c-7a6b87eeced1
 
-*中国語の紹介動画 · 60秒*
+*中国語の紹介動画 · 40秒 · [MP4をダウンロード](../media/geospace-promo/GEOSpace_promo.mp4)*
 
 ---
 

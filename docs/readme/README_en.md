@@ -2,13 +2,13 @@
 
 > Languages: [简体中文](../../README.md) | [English](README_en.md) | [日本語](README_ja.md) | [Español](README_es.md) | [Русский](README_ru.md) | [Português (BR)](README_pt_BR.md)
 
-## GEOFlow in 60 seconds
+## GEOSpace and BZ LieFeng in 40 seconds
 
-See how GEOFlow connects trusted knowledge, AI content production, quality gates, human review, and multi-site publishing in one workflow.
+See how the LieFeng team turns brand facts into useful content, reviews it, publishes it, and learns from the results.
 
-https://github.com/user-attachments/assets/8dbbf34e-e9c1-4139-977a-8e78394e34d9
+https://github.com/user-attachments/assets/ac1fc130-1287-43f4-8a6c-7a6b87eeced1
 
-*60-second video in Chinese*
+*40-second video in Chinese · [Download MP4](../media/geospace-promo/GEOSpace_promo.mp4)*
 
 ---
 

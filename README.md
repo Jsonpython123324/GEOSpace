@@ -4,21 +4,19 @@ GEOSpace 是猎风 GEO 团队的内容运营工作台。仓库包含已适配的
 
 项目基于 GEOFlow 3.2.1 开发，保留上游 AGPL-3.0 许可证及技术文档。下文是上游项目说明，供需要维护底层功能的团队成员参考。
 
+## 40 秒了解猎风 GEO
+
+从品牌事实、方法文章、人工审核到多渠道分发与复盘，了解猎风团队的内容运营方法。
+
+https://github.com/user-attachments/assets/ac1fc130-1287-43f4-8a6c-7a6b87eeced1
+
+*猎风 GEO · GEOSpace · 40 秒 · [下载 MP4](docs/media/geospace-promo/GEOSpace_promo.mp4)*
+
 ---
 
 ## 上游项目资料：GEOFlow 3.2.1
 
 > Languages: [简体中文](README.md) | [English](docs/readme/README_en.md) | [日本語](docs/readme/README_ja.md) | [Español](docs/readme/README_es.md) | [Русский](docs/readme/README_ru.md) | [Português (BR)](docs/readme/README_pt_BR.md)
-
-## 60 秒了解 GEOFlow
-
-从可信知识到 AI 内容生产、质量门禁、人工审核与多站点分发，60 秒看懂企业官网的 GEO 运营流程。
-
-https://github.com/user-attachments/assets/8dbbf34e-e9c1-4139-977a-8e78394e34d9
-
-*中文介绍 · 60 秒*
-
----
 
 > 面向企业官网的开源 GEO 智能运营系统
 

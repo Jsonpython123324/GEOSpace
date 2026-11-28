@@ -2,13 +2,13 @@
 
 > Languages: [简体中文](../../README.md) | [English](README_en.md) | [日本語](README_ja.md) | [Español](README_es.md) | [Русский](README_ru.md) | [Português (BR)](README_pt_BR.md)
 
-## GEOFlow за 60 секунд
+## GEOSpace и BZ LieFeng за 40 секунд
 
-Посмотрите, как GEOFlow объединяет проверенные знания, создание контента с помощью ИИ, контроль качества, редакторскую проверку и публикацию на нескольких сайтах в одном рабочем процессе.
+Узнайте, как команда LieFeng превращает проверенные сведения о бренде в полезный контент, проверяет его, публикует и анализирует результаты.
 
-https://github.com/user-attachments/assets/8dbbf34e-e9c1-4139-977a-8e78394e34d9
+https://github.com/user-attachments/assets/ac1fc130-1287-43f4-8a6c-7a6b87eeced1
 
-*Видео на китайском языке · 60 секунд*
+*Видео на китайском языке · 40 секунд · [Скачать MP4](../media/geospace-promo/GEOSpace_promo.mp4)*
 
 ---
 

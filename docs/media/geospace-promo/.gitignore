@@ -1,0 +1,5 @@
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+out/
+node_modules/
