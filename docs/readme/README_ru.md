@@ -275,9 +275,3 @@ GEOFLOW_TELEMETRY_ENABLED=false
 - [日本語 README](README_ja.md)
 - [Español README](README_es.md)
 - [Português (BR) README](README_pt_BR.md)
-
----
-
-## История звёзд
-
-[![Star History Chart](https://star-history.dera.page/svg?repos=yaojingang/GEOFlow&type=Date)](https://star-history.dera.page/#yaojingang/GEOFlow&Date)

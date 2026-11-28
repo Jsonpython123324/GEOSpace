@@ -275,9 +275,3 @@ Não são enviados domínios, caminhos, contas, e-mails, artigos, cookies, `APP_
 - [日本語 README](README_ja.md)
 - [Español README](README_es.md)
 - [Русский README](README_ru.md)
-
----
-
-## Histórico de estrelas
-
-[![Star History Chart](https://star-history.dera.page/svg?repos=yaojingang/GEOFlow&type=Date)](https://star-history.dera.page/#yaojingang/GEOFlow&Date)
