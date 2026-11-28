@@ -4,7 +4,7 @@
 
 ## 首次安装
 
-1. 从团队私有仓库页面复制克隆地址，在自己的电脑上克隆。
+1. 获得仓库访问权限后，运行 `git clone git@github.com:Jsonpython123324/GEOSpace.git`，或从[团队私有仓库](https://github.com/Jsonpython123324/GEOSpace)页面复制 HTTPS 克隆地址。
 2. 在项目目录运行 `cp .env.example .env`。启动前设置 `.env` 中的 `APP_URL`、`APP_PORT`、`GEOFLOW_ADMIN_EMAIL`、`GEOFLOW_ADMIN_PASSWORD` 和 `DB_PASSWORD`。管理员密码请使用独立的强密码。
 3. 运行 `docker compose up -d --build`，等待 `app`、`web`、`postgres` 和 `redis` 正常启动。
 4. 运行 `docker compose exec -T app php artisan db:seed --class=LiefengTeamSeeder --force`。此命令设置猎风品牌和主题，并创建团队作者、三个分类、四篇文章和服务咨询表；再次执行不会复制文章或表单，但会刷新品牌设置。
