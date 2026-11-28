@@ -5,41 +5,57 @@
 @endphp
 
 <section class="lf-hero">
+    <div class="lf-hero__texture" aria-hidden="true"></div>
     <div class="ent-shell lf-hero__grid">
-        <div>
-            <span class="lf-kicker">LIEFENG GEO · 猎风 GEO</span>
-            <h1>让值得信任的品牌信息，<span>成为 AI 回答的可靠依据。</span></h1>
-            <p class="lf-lead">猎风 GEO 面向需要长期经营专业声誉的团队，梳理品牌事实、建设知识内容、优化发布路径，并持续观察 AI 搜索中的提及与引用。</p>
+        <div class="lf-hero__copy">
+            <div class="lf-hero__eyebrow"><span class="lf-hero__eyebrow-line" aria-hidden="true"></span><span>BZ LIEFENG / GEO STUDIO</span></div>
+            <p class="lf-hero__overline">品牌信息工程 · 生成式搜索可见性</p>
+            <h1>让品牌信息<br><em>有坐标，</em><br>让每一次引用<br><em>有依据。</em></h1>
+            <p class="lf-lead">猎风 GEO 将分散的品牌事实，组织成可理解、可引用、可持续更新的知识空间。以诊断、内容工程与持续复盘，建立值得信任的 AI 搜索存在感。</p>
             <div class="lf-actions">
-                <a class="lf-button lf-button--solid" href="#contact">联系猎风团队 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-                <a class="lf-button lf-button--outline" href="#services">了解服务方法</a>
+                <a class="lf-button lf-button--solid" href="#contact">讨论你的品牌 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                <a class="lf-button lf-button--outline" href="#services">探索服务路径 <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
             </div>
-            <p class="lf-hero__note">以可核实的信息为基础，不承诺特定模型的固定排名。</p>
+            <p class="lf-hero__note"><span aria-hidden="true">✳</span> 以可核实的信息为基础，不承诺特定模型的固定排名。</p>
         </div>
-        <div class="lf-hero__panel" aria-label="猎风 GEO 工作路径">
-            <div class="lf-panel__top"><span>猎风 GEO 工作路径</span><span class="lf-panel__dot"></span></div>
-            <ol class="lf-path">
-                <li><span>01</span><div><strong>诊断现状</strong><small>梳理目标问题、已有内容与 AI 回答中的品牌呈现</small></div></li>
-                <li><span>02</span><div><strong>建立事实源</strong><small>整理服务、证据、问答和可公开引用的信息</small></div></li>
-                <li><span>03</span><div><strong>生产与分发</strong><small>把知识转为可阅读、可检索、可维护的内容</small></div></li>
-                <li><span>04</span><div><strong>持续复盘</strong><small>跟踪提及、引用、访问与线索，调整下一轮工作</small></div></li>
-            </ol>
-            <p class="lf-panel__caption">从真实知识出发，按可验证的证据迭代。</p>
+        <div class="lf-scene" role="img" aria-label="以品牌事实为中心，连接知识资产、内容分发与持续复盘的空间示意图">
+            <div class="lf-scene__grid" aria-hidden="true"></div>
+            <div class="lf-scene__ring lf-scene__ring--outer" aria-hidden="true"></div>
+            <div class="lf-scene__ring lf-scene__ring--inner" aria-hidden="true"></div>
+            <div class="lf-scene__cross lf-scene__cross--top" aria-hidden="true"></div>
+            <div class="lf-scene__cross lf-scene__cross--bottom" aria-hidden="true"></div>
+            <div class="lf-scene__core"><span>TRUSTED SOURCE / 00</span><strong>品牌事实源</strong><small>可核验 · 可追溯 · 可更新</small></div>
+            <div class="lf-scene__node lf-scene__node--one"><span>01 / DISCOVER</span><strong>目标问题</strong><small>识别真实需求</small></div>
+            <div class="lf-scene__node lf-scene__node--two"><span>02 / STRUCTURE</span><strong>知识资产</strong><small>建立统一口径</small></div>
+            <div class="lf-scene__node lf-scene__node--three"><span>03 / PUBLISH</span><strong>内容与分发</strong><small>连接公开渠道</small></div>
+            <div class="lf-scene__node lf-scene__node--four"><span>04 / MEASURE</span><strong>信号与复盘</strong><small>观察实际变化</small></div>
+            <div class="lf-scene__caption"><span>FIG. 01</span><span>猎风 GEO · 品牌知识空间</span></div>
         </div>
+    </div>
+    <div class="ent-shell lf-hero__principles" aria-label="猎风 GEO 工作原则">
+        <span>01 / 事实可核验</span><span>02 / 内容可追溯</span><span>03 / 效果可复盘</span>
+    </div>
+</section>
+
+<section class="lf-statement">
+    <div class="ent-shell lf-statement__inner">
+        <span class="lf-kicker">THE LIEFENG APPROACH</span>
+        <p>大模型如何理解一个品牌，取决于它能找到什么、读懂什么，以及能否<span>核实这些信息。</span></p>
+        <a href="{{ route('site.about') }}" aria-label="了解猎风 GEO 的工作原则"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
     </div>
 </section>
 
 <section class="lf-section" id="services">
     <div class="ent-shell">
         <div class="lf-section__head">
-            <div><span class="lf-kicker">WHAT WE DO</span><h2>我们提供的服务</h2></div>
-            <p>把 GEO 拆成可以执行和复盘的工作，而不是一次性的文章生成。</p>
+            <div><span class="lf-kicker">01 / WHAT WE DO</span><h2>从品牌事实到<span>可信答案</span></h2></div>
+            <p>一套有顺序、可执行、可复盘的 GEO 工作方法。每一步都有明确的输入、产出与判断依据。</p>
         </div>
         <div class="lf-card-grid lf-card-grid--four">
-            <article class="lf-card"><span class="lf-card__index">01 / 诊断</span><h3>AI 可见性诊断</h3><p>定义目标客户的真实提问，检查品牌信息在搜索及大模型回答中的可见情况，形成问题清单。</p></article>
-            <article class="lf-card"><span class="lf-card__index">02 / 知识</span><h3>品牌知识资产</h3><p>整理公司、服务、方法、常见问题和可核实证据，建立统一的事实来源与更新机制。</p></article>
-            <article class="lf-card"><span class="lf-card__index">03 / 内容</span><h3>内容工程与分发</h3><p>围绕用户问题组织文章和页面，审核事实与引用，再发布到适合被发现的自有渠道。</p></article>
-            <article class="lf-card"><span class="lf-card__index">04 / 复盘</span><h3>持续监测与迭代</h3><p>观察品牌提及、来源引用、自然访问和有效咨询，用变化指导下一轮内容与页面调整。</p></article>
+            <article class="lf-card"><span class="lf-card__index">01 / DIAGNOSE</span><span class="lf-card__glyph" aria-hidden="true">↗</span><h3>AI 可见性诊断</h3><p>定义目标客户的真实提问，检查品牌信息在搜索及大模型回答中的可见情况，形成问题清单。</p><span class="lf-card__footer">找到品牌当前的位置</span></article>
+            <article class="lf-card"><span class="lf-card__index">02 / FOUNDATION</span><span class="lf-card__glyph" aria-hidden="true">✳</span><h3>品牌知识资产</h3><p>整理公司、服务、方法、常见问题和可核实证据，建立统一的事实来源与更新机制。</p><span class="lf-card__footer">形成可靠的事实基础</span></article>
+            <article class="lf-card"><span class="lf-card__index">03 / DISTRIBUTION</span><span class="lf-card__glyph" aria-hidden="true">↗</span><h3>内容工程与分发</h3><p>围绕用户问题组织文章和页面，审核事实与引用，再发布到适合被发现的自有渠道。</p><span class="lf-card__footer">让信息进入公开空间</span></article>
+            <article class="lf-card"><span class="lf-card__index">04 / INTELLIGENCE</span><span class="lf-card__glyph" aria-hidden="true">◉</span><h3>持续监测与迭代</h3><p>观察品牌提及、来源引用、自然访问和有效咨询，用变化指导下一轮内容与页面调整。</p><span class="lf-card__footer">用变化校准下一步</span></article>
         </div>
     </div>
 </section>
@@ -47,13 +63,13 @@
 <section class="lf-section lf-section--tint" id="projects">
     <div class="ent-shell">
         <div class="lf-section__head">
-            <div><span class="lf-kicker">TEAM PROJECTS</span><h2>团队正在建设的项目</h2></div>
+            <div><span class="lf-kicker">02 / TEAM PROJECTS</span><h2>让方法在<span>项目中落地</span></h2></div>
             <p>以下是猎风团队的内部实践与方法建设，当前不作为客户案例展示。</p>
         </div>
         <div class="lf-card-grid lf-card-grid--three">
-            <article class="lf-project"><span class="lf-status">本地演示</span><h3>猎风 GEO 服务站</h3><p>把服务方法、团队介绍、知识文章和咨询入口组织为可浏览的品牌站点。</p><a href="{{ route('site.about') }}">查看团队介绍 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
-            <article class="lf-project"><span class="lf-status">内部建设</span><h3>品牌知识资产库</h3><p>整理猎风的定位、服务边界和常见问题，建立内容撰写前可核对的事实材料。</p><a href="{{ route('site.home').'#updates' }}">查看相关内容 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
-            <article class="lf-project"><span class="lf-status">方法验证</span><h3>AI 可见性基线</h3><p>设计问题集与记录方法，用品牌提及、引用来源及有效咨询观察后续变化。</p><a href="{{ route('site.home').'#contact' }}">交流诊断方法 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 01</span><span class="lf-status">本地演示</span></div><h3>猎风 GEO 服务站</h3><p>把服务方法、团队介绍、知识文章和咨询入口组织为可浏览的品牌站点。</p><a href="{{ route('site.about') }}">查看团队介绍 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">内部建设</span></div><h3>品牌知识资产库</h3><p>整理猎风的定位、服务边界和常见问题，建立内容撰写前可核对的事实材料。</p><a href="{{ route('site.home').'#updates' }}">查看相关内容 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 03</span><span class="lf-status">方法验证</span></div><h3>AI 可见性基线</h3><p>设计问题集与记录方法，用品牌提及、引用来源及有效咨询观察后续变化。</p><a href="{{ route('site.home').'#contact' }}">交流诊断方法 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
         </div>
     </div>
 </section>
@@ -61,7 +77,7 @@
 <section class="lf-section" id="updates">
     <div class="ent-shell">
         <div class="lf-section__head">
-            <div><span class="lf-kicker">TEAM UPDATES</span><h2>团队动态与观点</h2></div>
+            <div><span class="lf-kicker">03 / JOURNAL</span><h2>持续记录，<span>持续校准</span></h2></div>
             <p>围绕 GEO 方法、服务选择、衡量方式和知识建设，持续记录我们的思考。</p>
         </div>
         <div class="lf-update-list">

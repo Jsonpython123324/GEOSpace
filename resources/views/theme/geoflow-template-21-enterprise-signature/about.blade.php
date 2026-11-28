@@ -40,9 +40,9 @@
     <article class="lf-about">
         <header class="lf-about__hero">
             <div class="ent-shell">
-                <span class="lf-kicker">ABOUT LIEFENG GEO</span>
-                <h1>关于猎风 GEO</h1>
-                <p>我们围绕真实、可核实的品牌知识，设计从诊断到内容、分发与复盘的 GEO 工作方法。</p>
+                <span class="lf-kicker">ABOUT / BZ LIEFENG</span>
+                <h1>把事实放在<br><em>表达之前。</em></h1>
+                <p>猎风 GEO 围绕真实、可核实的品牌知识，设计从诊断到内容、分发与复盘的 GEO 工作方法。每一项对外表达，都应当有清晰的来源与边界。</p>
                 <a class="lf-button lf-button--outline" href="{{ route('site.home').'#contact' }}">联系团队 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
             </div>
         </header>
@@ -59,9 +59,9 @@
             <div class="ent-shell">
                 <div class="lf-section__head"><div><span class="lf-kicker">CURRENT WORK</span><h2>当前团队项目</h2></div><p>这些是内部建设和方法验证项目，尚无可公开展示的客户效果数据。</p></div>
                 <div class="lf-card-grid lf-card-grid--three">
-                    <article class="lf-project"><span class="lf-status">本地演示</span><h3>猎风 GEO 服务站</h3><p>展示服务说明、团队信息、知识文章与咨询入口，验证品牌信息的公开呈现方式。</p></article>
-                    <article class="lf-project"><span class="lf-status">内部建设</span><h3>品牌知识资产库</h3><p>整理定位、服务边界和常见问题，为后续内容生产提供统一的事实来源。</p></article>
-                    <article class="lf-project"><span class="lf-status">方法验证</span><h3>AI 可见性基线</h3><p>设计问题集和记录方式，观察品牌提及及引用来源如何随内容建设变化。</p></article>
+                    <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 01</span><span class="lf-status">本地演示</span></div><h3>猎风 GEO 服务站</h3><p>展示服务说明、团队信息、知识文章与咨询入口，验证品牌信息的公开呈现方式。</p></article>
+                    <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">内部建设</span></div><h3>品牌知识资产库</h3><p>整理定位、服务边界和常见问题，为后续内容生产提供统一的事实来源。</p></article>
+                    <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 03</span><span class="lf-status">方法验证</span></div><h3>AI 可见性基线</h3><p>设计问题集和记录方式，观察品牌提及及引用来源如何随内容建设变化。</p></article>
                 </div>
             </div>
         </section>
