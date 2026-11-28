@@ -23,7 +23,7 @@ class AdminWelcomeModalTest extends TestCase
         $modal = $this->modalPayload($response);
         $this->assertSame('intro', $modal['state']['mode']);
         $this->assertFalse($modal['state']['shouldAutoOpen']);
-        $this->assertSame('欢迎使用 GEOFlow 3.2.1', $modal['copy']['zh-CN']['letter']['title']);
+        $this->assertSame('欢迎使用 GEOSpace 3.2.1', $modal['copy']['zh-CN']['letter']['title']);
         Http::assertSentCount(1);
     }
 
@@ -37,7 +37,7 @@ class AdminWelcomeModalTest extends TestCase
 
         $this->assertSame('intro', $modal['state']['mode']);
         $this->assertFalse($modal['state']['shouldAutoOpen']);
-        $this->assertSame('欢迎使用 GEOFlow 3.3.0', $modal['copy']['zh-CN']['letter']['title']);
+        $this->assertSame('欢迎使用 GEOSpace 3.3.0', $modal['copy']['zh-CN']['letter']['title']);
     }
 
     public function test_a_genuinely_newer_release_shows_accurate_metadata_and_opens_once(): void

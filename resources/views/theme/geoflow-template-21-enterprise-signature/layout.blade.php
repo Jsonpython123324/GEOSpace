@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}">
     <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/theme.css') }}">
+    @if($siteName === '猎风 GEO')
+        <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng.css') }}?v=20261128e">
+    @endif
     <script src="{{ asset('js/lucide.min.js') }}" defer></script>
     @if(!empty($headAnalyticsCode))
         {!! $headAnalyticsCode !!}

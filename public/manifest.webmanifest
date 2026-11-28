@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "GEOFlow",
-  "short_name": "GEOFlow",
-  "description": "GEOFlow 内容运营与人工发布工作台。",
+  "name": "GEOSpace",
+  "short_name": "GEOSpace",
+  "description": "GEOSpace 内容运营与人工发布工作台。",
   "start_url": "app",
   "scope": "./",
   "display": "standalone",

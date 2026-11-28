@@ -1,4 +1,12 @@
-# GEOFlow 3.2.1
+# GEOSpace · BZ LieFeng 团队版
+
+GEOSpace 是猎风 GEO 团队的内容运营工作台。仓库包含已适配的团队站主题、四篇方法文章、咨询表和可重复执行的初始化数据。首次安装与团队协作步骤见 [TEAM_SETUP.md](TEAM_SETUP.md)。
+
+项目基于 GEOFlow 3.2.1 开发，保留上游 AGPL-3.0 许可证及技术文档。下文是上游项目说明，供需要维护底层功能的团队成员参考。
+
+---
+
+## 上游项目资料：GEOFlow 3.2.1
 
 > Languages: [简体中文](README.md) | [English](docs/readme/README_en.md) | [日本語](docs/readme/README_ja.md) | [Español](docs/readme/README_es.md) | [Русский](docs/readme/README_ru.md) | [Português (BR)](docs/readme/README_pt_BR.md)
 

@@ -45,7 +45,7 @@ class AdminUserSeeder extends Seeder
             'username' => $username,
             'email' => $email,
             'password' => $password,
-            'display_name' => 'Administrator',
+            'display_name' => '团队管理员',
             'role' => 'super_admin',
             'status' => 'active',
         ]);

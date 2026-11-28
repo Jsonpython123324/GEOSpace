@@ -48,6 +48,9 @@
                     <i data-lucide="info" class="w-4 h-4 mr-1"></i>
                     关于
                 </a>
+                @if($siteName === '猎风 GEO')
+                    <a href="{{ route('site.lead-forms.show', 'liefeng-consultation') }}" class="flex items-center rounded-lg bg-teal-700 px-3 py-2 text-sm font-medium text-white hover:bg-teal-800">咨询服务</a>
+                @endif
 
             </nav>
 
@@ -82,6 +85,9 @@
                     <i data-lucide="info" class="w-4 h-4 mr-3"></i>
                     关于
                 </a>
+                @if($siteName === '猎风 GEO')
+                    <a href="{{ route('site.lead-forms.show', 'liefeng-consultation') }}" class="mobile-nav-link flex items-center text-sm font-medium text-teal-700">咨询服务</a>
+                @endif
             </nav>
         </div>
     </div>

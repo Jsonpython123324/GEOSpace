@@ -17,7 +17,7 @@
         data-sidebar-resize
     ></div>
     <div class="gf-sidebar__brand">
-        <a class="gf-wordmark" href="{{ \App\Support\AdminWeb::routePath('admin.dashboard') }}">GEOFlow</a>
+        <a class="gf-wordmark" href="{{ \App\Support\AdminWeb::routePath('admin.dashboard') }}">GEOSpace</a>
         <button class="gf-icon-button" type="button" aria-label="{{ __('admin.ui_v3.collapse_sidebar') }}" aria-expanded="true" data-sidebar-collapse><i data-lucide="panel-left-close"></i></button>
         <button class="gf-icon-button gf-mobile-only" type="button" aria-label="{{ __('admin.ui_v3.close_sidebar') }}" data-sidebar-close><i data-lucide="x"></i></button>
     </div>
@@ -73,7 +73,7 @@
         <button class="gf-sidebar__account" type="button" data-dialog-open="account" aria-label="{{ __('admin.ui_v3.open_account', ['name' => $accountName]) }}">
             <span class="gf-account-avatar">{{ $accountInitial }}</span><span class="gf-account-name">{{ $accountName }}</span><i data-lucide="chevron-right"></i>
         </button>
-        <button class="gf-icon-button gf-sidebar__utility" type="button" data-dialog-open="qr" aria-label="{{ __('admin.ui_v3.open_qr') }}" title="{{ __('admin.ui_v3.open_qr') }}"><i data-lucide="qr-code"></i></button>
+        <button class="gf-icon-button gf-sidebar__utility" type="button" data-dialog-open="qr" aria-label="联系团队管理员" title="联系团队管理员"><i data-lucide="qr-code"></i></button>
         <button class="gf-icon-button gf-sidebar__utility" type="button" data-dialog-open="quick-settings" aria-label="{{ __('admin.ui_v3.open_settings') }}"><i data-lucide="settings"></i></button>
     </div>
 </aside>

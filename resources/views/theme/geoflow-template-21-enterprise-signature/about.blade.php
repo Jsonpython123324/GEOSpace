@@ -6,7 +6,18 @@
     @php
         $schemaAtContext = chr(64).'context';
         $schemaAtType = chr(64).'type';
-        $aboutSchema = [
+        $aboutSchema = !empty($isBrandedAbout) ? [
+            $schemaAtContext => 'https://schema.org',
+            $schemaAtType => 'AboutPage',
+            'name' => '关于猎风 GEO',
+            'description' => $pageDescription,
+            'url' => $canonicalUrl ?? route('site.about'),
+            'mainEntity' => [
+                $schemaAtType => 'Organization',
+                'name' => '猎风 GEO',
+                'url' => route('site.home'),
+            ],
+        ] : [
             $schemaAtContext => 'https://schema.org',
             $schemaAtType => 'AboutPage',
             'name' => '关于 GEOFlow',
@@ -25,6 +36,44 @@
 @endpush
 
 @section('content')
+    @if(!empty($isBrandedAbout))
+    <article class="lf-about">
+        <header class="lf-about__hero">
+            <div class="ent-shell">
+                <span class="lf-kicker">ABOUT LIEFENG GEO</span>
+                <h1>关于猎风 GEO</h1>
+                <p>我们围绕真实、可核实的品牌知识，设计从诊断到内容、分发与复盘的 GEO 工作方法。</p>
+                <a class="lf-button lf-button--outline" href="{{ route('site.home').'#contact' }}">联系团队 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+        </header>
+        <section class="lf-section">
+            <div class="ent-shell lf-about__intro">
+                <div><span class="lf-kicker">OUR FOCUS</span><h2>我们在做什么</h2></div>
+                <div>
+                    <p>猎风 GEO 关注品牌在 AI 搜索与问答场景中被发现、理解和引用的过程。我们的工作从梳理事实开始：明确品牌提供什么服务、服务谁、哪些内容有证据支持，以及用户会如何提问。</p>
+                    <p>在此基础上，我们组织知识页面与文章，审查表述和引用，安排自有渠道发布，并通过品牌提及、来源引用、访问与咨询持续复盘。</p>
+                </div>
+            </div>
+        </section>
+        <section class="lf-section lf-section--tint">
+            <div class="ent-shell">
+                <div class="lf-section__head"><div><span class="lf-kicker">CURRENT WORK</span><h2>当前团队项目</h2></div><p>这些是内部建设和方法验证项目，尚无可公开展示的客户效果数据。</p></div>
+                <div class="lf-card-grid lf-card-grid--three">
+                    <article class="lf-project"><span class="lf-status">本地演示</span><h3>猎风 GEO 服务站</h3><p>展示服务说明、团队信息、知识文章与咨询入口，验证品牌信息的公开呈现方式。</p></article>
+                    <article class="lf-project"><span class="lf-status">内部建设</span><h3>品牌知识资产库</h3><p>整理定位、服务边界和常见问题，为后续内容生产提供统一的事实来源。</p></article>
+                    <article class="lf-project"><span class="lf-status">方法验证</span><h3>AI 可见性基线</h3><p>设计问题集和记录方式，观察品牌提及及引用来源如何随内容建设变化。</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="lf-section">
+            <div class="ent-shell lf-about__intro">
+                <div><span class="lf-kicker">HOW WE WORK</span><h2>工作原则</h2></div>
+                <div><p>先确认事实与证据，再生成和发布内容；把有效咨询与长期可见性纳入复盘；对外展示的方法、项目状态和结果均保持可核对。</p><p><a class="lf-inline-link" href="{{ route('site.home').'#updates' }}">阅读团队动态与观点 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></p></div>
+            </div>
+        </section>
+        @include('theme.geoflow-template-21-enterprise-signature.partials.liefeng-contact')
+    </article>
+    @else
     <article class="ent-article ent-about">
         <header class="ent-article-hero ent-about-hero">
             <div class="ent-article-shell">
@@ -57,4 +106,5 @@
             </aside>
         </div>
     </article>
+    @endif
 @endsection

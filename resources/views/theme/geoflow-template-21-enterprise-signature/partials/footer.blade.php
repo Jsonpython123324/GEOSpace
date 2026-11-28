@@ -1,4 +1,24 @@
 <footer class="ent-footer">
+    @if($siteName === '猎风 GEO')
+    <div class="ent-shell lf-footer">
+        <div class="lf-footer__intro">
+            <strong>猎风 GEO</strong>
+            <p>围绕可被核实的品牌信息，建设更容易被 AI 发现、理解与引用的内容资产。</p>
+        </div>
+        <div class="lf-footer__links">
+            <a href="{{ route('site.home').'#services' }}">服务方法</a>
+            <a href="{{ route('site.home').'#projects' }}">团队项目</a>
+            <a href="{{ route('site.home').'#updates' }}">团队动态</a>
+            <a href="{{ route('site.about') }}">关于我们</a>
+            <a href="{{ route('site.home').'#contact' }}">联系团队</a>
+        </div>
+        @include('site.partials.friend-links')
+        <div class="lf-footer__bottom">
+            <span>© {{ date('Y') }} BZ LieFeng · 猎风 GEO @include('site.partials.footer-filing')</span>
+            <span>由 GEOSpace 提供内容支持 · <a href="https://github.com/yaojingang/GEOFlow/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">开源许可</a></span>
+        </div>
+    </div>
+    @else
     <div class="ent-shell">
         <div class="ent-footer__grid">
             <div>
@@ -37,4 +57,5 @@
             <span>Built with GEOFlow · Enterprise Signature 21</span>
         </div>
     </div>
+    @endif
 </footer>

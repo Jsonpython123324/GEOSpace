@@ -37,8 +37,7 @@ class AdminWelcomeModalService
                 'dismissUrl' => AdminWeb::routePath('admin.welcome.dismiss'),
                 'csrfToken' => csrf_token(),
                 'links' => [
-                    'x' => 'https://x.com/yaojingang',
-                    'github' => $welcomeState['links']['github'],
+                    'github' => (string) config('geoflow.brand_github_url', ''),
                     'changelog' => $welcomeState['links']['changelog'],
                 ],
             ],

@@ -316,8 +316,8 @@ Route::prefix($adminPrefix)->name('admin.')->middleware(['admin.locale'])->group
             Route::get('/', [DistributionController::class, 'index'])->name('index');
             Route::get('create', [DistributionController::class, 'create'])->name('create');
             Route::post('create', [DistributionController::class, 'store'])->name('store');
+            Route::get('hosted-sites', [HostedSiteController::class, 'index'])->name('hosted-sites.index');
             Route::prefix('hosted-sites')->name('hosted-sites.')->middleware('hosted-sites.enabled')->scopeBindings()->group(function (): void {
-                Route::get('/', [HostedSiteController::class, 'index'])->name('index');
                 Route::get('create', [HostedSiteController::class, 'create'])->name('create');
                 Route::post('/', [HostedSiteController::class, 'store'])->name('store');
                 Route::get('{hostedSite}', [HostedSiteController::class, 'show'])->name('show');

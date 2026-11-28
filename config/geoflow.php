@@ -77,9 +77,11 @@ return [
     'admin_ui_v3_enabled' => filter_var(env('GEOFLOW_ADMIN_UI_V3_ENABLED', false), FILTER_VALIDATE_BOOLEAN),
 
     // 站点展示名称（页眉、标题等）
-    'site_name' => env('SITE_NAME', 'GEOFlow'),
+    'site_name' => env('SITE_NAME', 'GEOSpace'),
     // 站点完整/副标题文案
-    'site_full_name' => env('SITE_FULL_NAME', 'GEOFlow'),
+    'site_full_name' => env('SITE_FULL_NAME', 'GEOSpace'),
+    // 猎风定制展示链接。未配置私人仓库时，不显示“项目 GitHub”入口。
+    'brand_github_url' => rtrim((string) env('GEOSPACE_GITHUB_URL', ''), '/'),
     // 站点根 URL，用于生成绝对链接（末尾无斜杠）
     'site_url' => rtrim((string) env('SITE_URL', 'http://localhost'), '/'),
     'knowledge_fact_generation_max_per_run' => 200,

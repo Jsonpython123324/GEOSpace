@@ -24,7 +24,7 @@
                     {{ __('admin.distribution.page_heading') }}
                 </a>
             @else
-                <p class="text-xs font-semibold tracking-wide text-blue-700">GEOFlow / CONTENT OPERATIONS</p>
+                <p class="text-xs font-semibold tracking-wide text-blue-700">GEOSpace / CONTENT OPERATIONS</p>
             @endif
             <h1 class="mt-1 text-2xl font-bold text-gray-900">内链投放</h1>
             <p class="mt-1 text-sm text-gray-600">管理文章推荐入口、投放活动和实际效果</p>

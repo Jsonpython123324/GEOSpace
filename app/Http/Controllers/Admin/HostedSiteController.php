@@ -44,6 +44,14 @@ class HostedSiteController extends Controller
 
     public function index(): View
     {
+        if (! config('geoflow.hosted_sites.enabled', false)) {
+            return view('admin.distribution.hosted-sites.disabled', [
+                'pageTitle' => '托管渠道站点',
+                'activeMenu' => 'distribution',
+                'adminSiteName' => AdminWeb::siteName(),
+            ]);
+        }
+
         $profiles = HostedSiteProfile::query()
             ->with('channel')
             ->withCount([

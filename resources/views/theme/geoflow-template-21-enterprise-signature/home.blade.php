@@ -59,7 +59,9 @@
         $featuredResources = collect($featuredArticles ?? [])->take(3);
     @endphp
 
-    @if($isDefaultHome)
+    @if($isDefaultHome && $siteTitle === '猎风 GEO')
+        @include('theme.geoflow-template-21-enterprise-signature.liefeng-home')
+    @elseif($isDefaultHome)
         <section class="ent-hero">
             <div class="ent-shell ent-hero__grid">
                 <div class="ent-hero__content ent-reveal">
@@ -577,8 +579,8 @@
                         <div class="ent-empty-state ent-empty-state--wide">
                             <span>0 results</span>
                             <h2>{{ __('site.home_empty_title') }}</h2>
-                            <p>尝试使用更简短的关键词，或前往关于页面了解 GEOFlow。</p>
-                            <a href="{{ route('site.about') }}" class="ent-text-link">关于 GEOFlow <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+                            <p>尝试使用更简短的关键词，或前往关于页面了解{{ $siteTitle === '猎风 GEO' ? '猎风 GEO' : ' GEOFlow' }}。</p>
+                            <a href="{{ route('site.about') }}" class="ent-text-link">关于{{ $siteTitle === '猎风 GEO' ? '猎风 GEO' : ' GEOFlow' }} <i data-lucide="arrow-right" aria-hidden="true"></i></a>
                         </div>
                     @endforelse
                 </div>

@@ -26,9 +26,12 @@ class AboutController extends Controller
         $siteDescription = (string) ($map['site_description'] ?? config('geoflow.site_description', ''));
         $siteKeywords = (string) ($map['site_keywords'] ?? config('geoflow.site_keywords', ''));
         $isHosted = $this->currentSite->isHosted();
+        $isBranded = ! $isHosted && $siteTitle === '猎风 GEO';
         $defaultDescription = $isHosted
             ? ($siteDescription !== '' ? $siteDescription : '关于 '.$siteTitle)
-            : 'GEOFlow 是面向生成式引擎优化的开源智能内容工程与多站点分发系统，连接知识、生成、审核、发布、分发和数据分析。';
+            : ($isBranded && $siteDescription !== ''
+                ? $siteDescription
+                : 'GEOFlow 是面向生成式引擎优化的开源智能内容工程与多站点分发系统，连接知识、生成、审核、发布、分发和数据分析。');
         $aboutTitle = trim((string) ($map['about_title'] ?? ''));
         $aboutContent = trim((string) ($map['about_content'] ?? ''));
         $contactEmail = trim((string) ($map['contact_email'] ?? ''));
@@ -42,7 +45,7 @@ class AboutController extends Controller
             'siteKeywords' => $siteKeywords,
             'pageTitle' => $aboutTitle !== '' ? $aboutTitle : '关于 '.$siteTitle,
             'pageDescription' => $pageDescription,
-            'pageKeywords' => $isHosted
+            'pageKeywords' => ($isHosted || $isBranded)
                 ? $siteKeywords
                 : 'GEOFlow,GEO,生成式引擎优化,开源内容系统,知识库,多站点分发',
             'pageOgType' => 'website',
@@ -52,6 +55,7 @@ class AboutController extends Controller
             'aboutContent' => $aboutContent,
             'contactEmail' => $contactEmail,
             'isHostedAbout' => $isHosted,
+            'isBrandedAbout' => $isBranded,
         ];
 
         return $view ? $view->with($data) : SiteThemeViewResolver::first('about', $data);

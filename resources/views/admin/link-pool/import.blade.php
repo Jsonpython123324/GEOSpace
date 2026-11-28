@@ -5,7 +5,7 @@
 @section('content')
 @include('admin.link-pool.partials.header')
 <div class="mx-auto max-w-7xl space-y-5 px-4 sm:px-0">
-    <div><a href="{{ route('admin.link-pool.targets', $siteKey ? ['site' => $siteKey] : []) }}" class="text-sm font-medium text-blue-700">← 返回链接库</a><h2 class="mt-2 text-xl font-semibold text-gray-900">导入链接</h2><p class="mt-1 text-sm leading-6 text-gray-600">支持 GEOFlow 文章和任意外部网页的 HTTP / HTTPS 链接，包括首页、产品页和带参数的地址。外部链接由管理员直接导入，保存后自动检查可访问性。</p></div>
+    <div><a href="{{ route('admin.link-pool.targets', $siteKey ? ['site' => $siteKey] : []) }}" class="text-sm font-medium text-blue-700">← 返回链接库</a><h2 class="mt-2 text-xl font-semibold text-gray-900">导入链接</h2><p class="mt-1 text-sm leading-6 text-gray-600">支持 GEOSpace 文章和任意外部网页的 HTTP / HTTPS 链接，包括首页、产品页和带参数的地址。外部链接由管理员直接导入，保存后自动检查可访问性。</p></div>
     @if($counts)
         <div role="status" class="rounded-lg border border-green-200 bg-green-50 p-4 text-sm text-green-800">
             导入完成：新增 {{ $counts['new'] }}，更新 {{ $counts['update'] }}，重复 {{ $counts['duplicate'] }}，错误 {{ $counts['error'] }}。

@@ -75,7 +75,7 @@
             </p>
             <p class="mt-3 border-t border-gray-200 pt-3 text-xs text-gray-600">目标页爬虫访问：
                 @if($targetSiteKey === 'external')
-                    GEOFlow 无法采集外部网站的访问日志
+                    GEOSpace 无法采集外部网站的访问日志
                 @elseif($targetBots === null)
                     请选择目标站点查看
                 @else

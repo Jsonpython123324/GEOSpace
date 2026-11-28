@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('code') · GEOFlow</title>
+    <title>@yield('code') · GEOSpace</title>
     <link rel="stylesheet" href="{{ asset('css/admin-error-v3.css') }}">
 </head>
 <body class="gf-error-page">

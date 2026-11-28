@@ -3,7 +3,7 @@
     $pwaIconPath = \App\Support\AdminWeb::appPath('/icons/geoflow-app.svg');
     $pwaAppleTouchIconPath = \App\Support\AdminWeb::appPath('/icons/geoflow-app-192.png');
 @endphp
-<meta name="application-name" content="GEOFlow">
+<meta name="application-name" content="GEOSpace">
 <meta name="theme-color" content="#ffffff">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">

@@ -51,6 +51,20 @@ class AdminDistributionPageTest extends TestCase
 {
     use RefreshDatabase;
 
+    public function test_disabled_hosted_sites_open_an_explanation_but_keep_creation_closed(): void
+    {
+        config()->set('geoflow.hosted_sites.enabled', false);
+
+        $this->actingAs($this->admin(), 'admin')
+            ->get(route('admin.distribution.hosted-sites.index'))
+            ->assertOk()
+            ->assertSee('托管渠道站点尚未启用')
+            ->assertSee('GEOFLOW_HOSTED_SITES_ENABLED');
+
+        $this->get(route('admin.distribution.hosted-sites.create'))
+            ->assertNotFound();
+    }
+
     public function test_admin_can_open_distribution_management_page(): void
     {
         SiteSetting::query()->create([

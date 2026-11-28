@@ -3,8 +3,7 @@
     $isSuperAdmin = $admin->canManageProtectedWorkflows();
     $accountName = trim((string) $admin->name) ?: (string) $admin->username;
     $accountInitial = \Illuminate\Support\Str::upper(\Illuminate\Support\Str::substr($accountName, 0, 1));
-    $projectGithubUrl = 'https://github.com/yaojingang/GEOFlow';
-    $authorXUrl = 'https://x.com/yaojingang';
+    $teamQrAvailable = is_file(public_path('assets/liefeng/team-admin-qr.png'));
 @endphp
 <div class="gf-modal-backdrop" data-gf-modal="account" hidden>
     <section class="gf-modal" role="dialog" aria-modal="true" aria-labelledby="gf-account-title">
@@ -24,46 +23,50 @@
     <section class="gf-modal gf-modal--community" role="dialog" aria-modal="true" aria-labelledby="gf-qr-title" aria-describedby="gf-qr-subtitle">
         <header class="gf-modal__header">
             <div>
-                <span class="gf-modal__eyebrow">GEOFlow Community</span>
-                <h2 id="gf-qr-title">{{ __('admin.ui_v3.qr_title') }}</h2>
-                <p id="gf-qr-subtitle">{{ __('admin.ui_v3.qr_subtitle') }}</p>
+                <span class="gf-modal__eyebrow">猎风 GEO 团队</span>
+                <h2 id="gf-qr-title">联系团队管理员</h2>
+                <p id="gf-qr-subtitle">{{ $teamQrAvailable ? '使用团队微信二维码联系' : '团队微信二维码待上传，可先使用服务咨询表联系' }}</p>
             </div>
             <button class="gf-icon-button" type="button" data-dialog-close aria-label="{{ __('admin.ui_v3.close_dialog') }}"><i data-lucide="x"></i></button>
         </header>
         <div class="gf-modal__body gf-community-dialog">
             <figure class="gf-community-dialog__qr">
                 <div class="gf-community-dialog__qr-frame">
-                    <img
-                        src="{{ asset('assets/images/yao-jingang-wechat.jpg') }}"
-                        width="888"
-                        height="1128"
-                        alt="{{ __('admin.ui_v3.qr_image_alt') }}"
-                    >
+                    @if($teamQrAvailable)
+                        <img src="{{ asset('assets/liefeng/team-admin-qr.png') }}" width="420" height="420" alt="猎风 GEO 团队管理员微信二维码">
+                    @else
+                        <div class="flex min-h-[240px] flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-gray-300 bg-gray-50 p-6 text-center text-gray-500"><i data-lucide="qr-code" aria-hidden="true"></i><strong class="text-gray-800">团队二维码待上传</strong><span class="text-xs">上传后将在此处显示</span></div>
+                    @endif
                 </div>
-                <figcaption><i data-lucide="scan-line" aria-hidden="true"></i>{{ __('admin.ui_v3.qr_scan_hint') }}</figcaption>
+                <figcaption><i data-lucide="scan-line" aria-hidden="true"></i>团队管理员微信</figcaption>
             </figure>
             <div class="gf-community-dialog__content">
                 <div class="gf-community-dialog__intro">
-                    <span>{{ __('admin.ui_v3.qr_author') }}</span>
-                    <h3>{{ __('admin.ui_v3.qr_invitation_title') }}</h3>
-                    <p>{{ __('admin.ui_v3.qr_invitation') }}</p>
+                    <span>团队管理员</span>
+                    <h3>猎风 GEO 项目与动态</h3>
+                    <p>查看团队服务、内部项目与最新内容；如需沟通，可先通过咨询表提交需求。</p>
                 </div>
-                <nav class="gf-community-links" aria-label="{{ __('admin.ui_v3.qr_resources') }}">
-                    <p>{{ __('admin.ui_v3.qr_resources') }}</p>
-                    <a href="{{ $projectGithubUrl }}" target="_blank" rel="noopener noreferrer">
-                        <span class="gf-community-links__icon"><i data-lucide="git-fork" aria-hidden="true"></i></span>
-                        <span><strong>GitHub</strong><small>{{ __('admin.ui_v3.qr_github_hint') }}</small></span>
+                <nav class="gf-community-links" aria-label="猎风 GEO 项目与动态">
+                    <p>团队入口</p>
+                    <a href="{{ route('site.home').'#projects' }}">
+                        <span class="gf-community-links__icon"><i data-lucide="briefcase-business" aria-hidden="true"></i></span>
+                        <span><strong>团队项目</strong><small>查看当前内部建设与方法验证</small></span>
                         <i data-lucide="arrow-up-right" aria-hidden="true"></i>
                     </a>
-                    <a href="{{ $authorXUrl }}" target="_blank" rel="noopener noreferrer">
-                        <span class="gf-community-links__icon gf-community-links__icon--x" aria-hidden="true">X</span>
-                        <span><strong>{{ __('admin.ui_v3.qr_x_label') }}</strong><small>{{ __('admin.ui_v3.qr_x_hint') }}</small></span>
+                    <a href="{{ route('site.home').'#updates' }}">
+                        <span class="gf-community-links__icon"><i data-lucide="newspaper" aria-hidden="true"></i></span>
+                        <span><strong>团队动态</strong><small>阅读最新方法与实践文章</small></span>
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="{{ route('site.lead-forms.show', 'liefeng-consultation') }}">
+                        <span class="gf-community-links__icon"><i data-lucide="message-square" aria-hidden="true"></i></span>
+                        <span><strong>服务咨询</strong><small>向团队管理员提交需求</small></span>
                         <i data-lucide="arrow-up-right" aria-hidden="true"></i>
                     </a>
                 </nav>
             </div>
         </div>
-        <footer class="gf-modal__footer gf-community-dialog__footer"><span><i data-lucide="message-circle-heart" aria-hidden="true"></i>{{ __('admin.ui_v3.qr_hint') }}</span><button class="gf-button" type="button" data-dialog-close>{{ __('admin.ui_v3.close_dialog') }}</button></footer>
+        <footer class="gf-modal__footer gf-community-dialog__footer"><span><i data-lucide="message-circle-heart" aria-hidden="true"></i>团队二维码可稍后补充</span><button class="gf-button" type="button" data-dialog-close>{{ __('admin.ui_v3.close_dialog') }}</button></footer>
     </section>
 </div>
 <div class="gf-modal-backdrop" data-gf-modal="quick-settings" hidden>

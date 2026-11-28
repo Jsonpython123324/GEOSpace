@@ -5,6 +5,14 @@
 @endphp
 
 <header class="ent-header" data-ent-header>
+    @if($siteName === '猎风 GEO')
+    <div class="ent-demo-bar">
+        <div class="ent-shell ent-demo-bar__inner">
+            <span class="ent-demo-dot" aria-hidden="true"></span>
+            <span>猎风 GEO · 团队服务与实践</span>
+        </div>
+    </div>
+    @else
     <div class="ent-demo-bar">
         <div class="ent-shell ent-demo-bar__inner">
             <span class="ent-demo-dot" aria-hidden="true"></span>
@@ -12,6 +20,7 @@
             <span>客户、案例、覆盖与指标均为演示信息</span>
         </div>
     </div>
+    @endif
 
     <div class="ent-shell ent-header__row">
         <a href="{{ route('site.home') }}" class="ent-brand" aria-label="{{ $siteName }}">
@@ -19,13 +28,20 @@
                 <img src="{{ $siteLogo }}" alt="{{ $siteName }}" class="ent-brand__logo">
             @else
                 <span class="ent-brand__mark" aria-hidden="true">
-                    <span>G</span>
+                    <span>{{ $siteName === '猎风 GEO' ? '猎' : 'G' }}</span>
                 </span>
                 <span class="ent-brand__name">{{ $siteName }}</span>
             @endif
         </a>
 
         <nav class="ent-nav" aria-label="主要导航">
+            @if($siteName === '猎风 GEO')
+            <a href="{{ route('site.home') }}" class="{{ $isHome ? 'is-active' : '' }}">首页</a>
+            <a href="{{ route('site.home').'#services' }}">服务方法</a>
+            <a href="{{ route('site.home').'#projects' }}">团队项目</a>
+            <a href="{{ route('site.home').'#updates' }}">团队动态</a>
+            <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于我们</a>
+            @else
             <a href="{{ route('site.home') }}" data-nav-item="home" class="{{ $isHome ? 'is-active' : '' }}">{{ __('front.nav.home') }}</a>
             <a href="{{ route('site.home').'#platform' }}">平台</a>
             <a href="{{ route('site.home').'#ecosystem' }}">开源生态</a>
@@ -34,6 +50,7 @@
             @endforeach
             <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于</a>
         @include('site.partials.topic-navigation')
+            @endif
             </nav>
 
         <div class="ent-header__actions">
@@ -47,10 +64,11 @@
             >
                 <i data-lucide="search" aria-hidden="true"></i>
             </button>
-            <a href="{{ $repositoryUrl }}" class="ent-header__repository" target="_blank" rel="noopener noreferrer">
-                <i data-lucide="code-2" aria-hidden="true"></i>
-                <span>开源仓库</span>
-            </a>
+            @if($siteName === '猎风 GEO')
+                <a href="{{ route('site.home').'#contact' }}" class="ent-header__repository" aria-label="联系团队"><span>联系团队</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            @else
+                <a href="{{ $repositoryUrl }}" class="ent-header__repository" target="_blank" rel="noopener noreferrer"><i data-lucide="code-2" aria-hidden="true"></i><span>开源仓库</span></a>
+            @endif
             <button
                 type="button"
                 class="ent-menu-trigger"
@@ -80,6 +98,14 @@
 
     <nav id="ent-mobile-nav" class="ent-mobile-nav" data-ent-mobile-nav aria-label="移动导航" hidden>
         <div class="ent-shell ent-mobile-nav__inner">
+            @if($siteName === '猎风 GEO')
+            <a href="{{ route('site.home') }}">首页</a>
+            <a href="{{ route('site.home').'#services' }}">服务方法</a>
+            <a href="{{ route('site.home').'#projects' }}">团队项目</a>
+            <a href="{{ route('site.home').'#updates' }}">团队动态</a>
+            <a href="{{ route('site.about') }}">关于我们</a>
+            <a href="{{ route('site.home').'#contact' }}">联系团队</a>
+            @else
             <a href="{{ route('site.home') }}" data-nav-item="home" class="{{ $isHome ? 'is-active' : '' }}">{{ __('front.nav.home') }}</a>
             <a href="{{ route('site.home').'#platform' }}">平台</a>
             <a href="{{ route('site.home').'#ecosystem' }}">开源生态</a>
@@ -88,7 +114,8 @@
             @endforeach
             <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于 GEOFlow</a>
             <a href="{{ $repositoryUrl }}" target="_blank" rel="noopener noreferrer">GitHub 开源仓库</a>
+            @include('site.partials.topic-navigation')
+            @endif
         </div>
-    @include('site.partials.topic-navigation')
-            </nav>
+    </nav>
 </header>

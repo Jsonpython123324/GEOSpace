@@ -46,17 +46,16 @@ return static function (array $welcomeState): array {
                 'switch_label' => 'English',
                 'close' => '关闭',
                 'links_label' => '建议先查看更新日志，再决定是否现在升级。',
-                'author_link' => '作者 X 主页',
                 'github_link' => '项目 GitHub',
                 'changelog_link' => '更新日志',
             ],
             'letter' => [
-                'title' => 'GEOFlow 有新版本可更新',
+                'title' => 'GEOSpace 有新版本可更新',
                 'subtitle' => '当前版本 v'.$currentVersion.'，最新版本 v'.$latestVersion.'。',
                 'blocks' => [
                     [
                         'type' => 'paragraph',
-                        'content' => $titleZh !== '' ? $titleZh : '后台已经检测到 GEOFlow 上游仓库有一个新版本可用。',
+                        'content' => $titleZh !== '' ? $titleZh : '后台已经检测到 GEOSpace 上游仓库有一个新版本可用。',
                     ],
                     [
                         'type' => 'paragraph',
@@ -84,17 +83,16 @@ return static function (array $welcomeState): array {
                 'switch_label' => '中文',
                 'close' => 'Close',
                 'links_label' => 'Review the changelog first, then decide when to upgrade.',
-                'author_link' => 'Author X Profile',
                 'github_link' => 'Project GitHub',
                 'changelog_link' => 'Changelog',
             ],
             'letter' => [
-                'title' => 'A new GEOFlow version is available',
+                'title' => 'A new GEOSpace version is available',
                 'subtitle' => 'Current version v'.$currentVersion.', latest version v'.$latestVersion.'.',
                 'blocks' => [
                     [
                         'type' => 'paragraph',
-                        'content' => $titleEn !== '' ? $titleEn : 'The admin has detected that a newer GEOFlow release is available in the upstream repository.',
+                        'content' => $titleEn !== '' ? $titleEn : 'The admin has detected that a newer GEOSpace release is available in the upstream repository.',
                     ],
                     [
                         'type' => 'paragraph',

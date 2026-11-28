@@ -14,7 +14,11 @@
     @if($leadFormTitle !== '' || $leadFormDescription !== '')
         <div class="mb-5">
             @if($leadFormTitle !== '')
-                <h2 class="{{ $embedded ? 'text-xl' : 'text-2xl' }} font-semibold text-gray-900">{{ $leadFormTitle }}</h2>
+                @if($embedded)
+                    <h2 class="text-xl font-semibold text-gray-900">{{ $leadFormTitle }}</h2>
+                @else
+                    <h1 class="text-2xl font-semibold text-gray-900">{{ $leadFormTitle }}</h1>
+                @endif
             @endif
             @if($leadFormDescription !== '')
                 <p class="mt-2 text-sm leading-6 text-gray-600">{{ $leadFormDescription }}</p>
