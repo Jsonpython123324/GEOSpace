@@ -10,6 +10,14 @@
     background: var(--lf-green);
 }
 
+.ent-body .lf-admin-entry {
+    padding-inline: 16px;
+    background: var(--lf-green);
+    color: #fff !important;
+}
+.ent-body .lf-admin-entry:hover { background: #0e584c; }
+.ent-body .lf-admin-entry svg { color: #fff; }
+
 .lf-kicker {
     display: inline-block;
     color: var(--lf-green);
@@ -141,6 +149,10 @@
     .lf-update__date { grid-column: 1 / -1; }
     .lf-update strong { grid-column: 1; }
     .lf-update > svg { grid-column: 2; grid-row: 2; }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+    .ent-body .lf-admin-entry { width: auto; }
+    .ent-body .lf-admin-entry span { display: inline; }
 }
 @media (max-width: 520px) {
     .lf-card-grid--four { grid-template-columns: 1fr; }

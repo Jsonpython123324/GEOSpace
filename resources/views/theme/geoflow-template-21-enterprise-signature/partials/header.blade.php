@@ -37,7 +37,7 @@
         <nav class="ent-nav" aria-label="主要导航">
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}" class="{{ $isHome ? 'is-active' : '' }}">首页</a>
-            <a href="{{ route('site.home').'#services' }}">服务方法</a>
+            <a href="{{ route('site.home').'#services' }}">服务</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
             <a href="{{ route('site.home').'#updates' }}">团队动态</a>
             <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于我们</a>
@@ -65,7 +65,7 @@
                 <i data-lucide="search" aria-hidden="true"></i>
             </button>
             @if($siteName === '猎风 GEO')
-                <a href="{{ route('site.home').'#contact' }}" class="ent-header__repository" aria-label="联系团队"><span>联系团队</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                <a href="{{ route('admin.entry') }}" class="ent-header__repository lf-admin-entry" aria-label="进入管理后台"><i data-lucide="lock-keyhole" aria-hidden="true"></i><span>管理后台</span></a>
             @else
                 <a href="{{ $repositoryUrl }}" class="ent-header__repository" target="_blank" rel="noopener noreferrer"><i data-lucide="code-2" aria-hidden="true"></i><span>开源仓库</span></a>
             @endif
@@ -100,11 +100,12 @@
         <div class="ent-shell ent-mobile-nav__inner">
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}">首页</a>
-            <a href="{{ route('site.home').'#services' }}">服务方法</a>
+            <a href="{{ route('site.home').'#services' }}">服务</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
             <a href="{{ route('site.home').'#updates' }}">团队动态</a>
             <a href="{{ route('site.about') }}">关于我们</a>
             <a href="{{ route('site.home').'#contact' }}">联系团队</a>
+            <a href="{{ route('admin.entry') }}">管理后台</a>
             @else
             <a href="{{ route('site.home') }}" data-nav-item="home" class="{{ $isHome ? 'is-active' : '' }}">{{ __('front.nav.home') }}</a>
             <a href="{{ route('site.home').'#platform' }}">平台</a>
