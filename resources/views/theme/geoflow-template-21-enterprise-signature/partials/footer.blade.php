@@ -15,7 +15,7 @@
         @include('site.partials.friend-links')
         <div class="lf-footer__bottom">
             <span>© {{ date('Y') }} BZ LieFeng · 猎风 GEO @include('site.partials.footer-filing')</span>
-            <span>由 GEOSpace 提供内容支持 · <a href="https://github.com/yaojingang/GEOFlow/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">开源许可</a></span>
+            <span>由 GEOSpace 提供内容支持</span>
         </div>
     </div>
     @else
