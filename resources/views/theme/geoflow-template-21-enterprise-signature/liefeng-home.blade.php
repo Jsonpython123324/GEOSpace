@@ -51,6 +51,8 @@
     </div>
 </section>
 
+<div class="lf-ticker" aria-label="猎风 GEO 工作链路"><div class="lf-ticker__track" aria-hidden="true"><span>品牌事实 <b>✳</b> 问题地图 <b>✳</b> 知识工程 <b>✳</b> 人工审核 <b>✳</b> 可信分发 <b>✳</b> 持续复盘 <b>✳</b></span><span>品牌事实 <b>✳</b> 问题地图 <b>✳</b> 知识工程 <b>✳</b> 人工审核 <b>✳</b> 可信分发 <b>✳</b> 持续复盘 <b>✳</b></span></div></div>
+
 <section class="lf-statement">
     <div class="ent-shell lf-statement__inner">
         <span class="lf-kicker">THE LIEFENG APPROACH</span>
@@ -70,9 +72,11 @@
     </div>
 </section>
 
+@include('theme.geoflow-template-21-enterprise-signature.partials.liefeng-capabilities')
+
 <section class="lf-section" id="services">
     <div class="ent-shell">
-        <div class="lf-section__head">
+        <div class="lf-section__head ent-reveal">
             <div><span class="lf-kicker">01 / WHAT WE DO</span><h2>从品牌事实到<span>可信答案</span></h2></div>
             <p>一套有顺序、可执行、可复盘的 GEO 工作方法。每一步都有明确的输入、产出与判断依据。</p>
         </div>
@@ -87,7 +91,7 @@
 
 <section class="lf-section lf-section--tint" id="projects">
     <div class="ent-shell">
-        <div class="lf-section__head">
+        <div class="lf-section__head ent-reveal">
             <div><span class="lf-kicker">02 / TEAM PROJECTS</span><h2>让方法在<span>项目中落地</span></h2></div>
             <p>以下是猎风团队的内部实践与方法建设，当前不作为客户案例展示。</p>
         </div>
@@ -101,7 +105,7 @@
 
 <section class="lf-section" id="updates">
     <div class="ent-shell">
-        <div class="lf-section__head">
+        <div class="lf-section__head ent-reveal">
             <div><span class="lf-kicker">03 / JOURNAL</span><h2>持续记录，<span>持续校准</span></h2></div>
             <p>围绕 GEO 方法、服务选择、衡量方式和知识建设，持续记录我们的思考。</p>
         </div>

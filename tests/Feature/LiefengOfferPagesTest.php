@@ -17,6 +17,14 @@ class LiefengOfferPagesTest extends TestCase
 
         $homepage = $this->get(route('site.home'))->assertOk();
 
+        $homepage
+            ->assertSee('id="capabilities"', false)
+            ->assertSee('data-lf-atlas-search', false)
+            ->assertSee('找到下一项')
+            ->assertSee('团队成员访问 Skill Atlas')
+            ->assertSee('liefeng-studio.css', false)
+            ->assertSee('href="'.route('site.home').'#capabilities"', false);
+
         foreach (['fde', 'systems', 'solutions'] as $page) {
             $homepage->assertSee('href="'.route('site.liefeng.'.$page).'"', false);
         }
@@ -50,6 +58,7 @@ class LiefengOfferPagesTest extends TestCase
 
     public function test_service_pages_are_not_exposed_for_other_site_names(): void
     {
+        $this->get(route('site.home'))->assertOk()->assertDontSee('data-lf-atlas-search', false);
         $this->get(route('site.liefeng.fde'))->assertNotFound();
         $this->get(route('site.liefeng.systems'))->assertNotFound();
         $this->get(route('site.liefeng.solutions'))->assertNotFound();
