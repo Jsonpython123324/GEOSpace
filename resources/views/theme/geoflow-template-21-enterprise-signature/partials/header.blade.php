@@ -34,10 +34,13 @@
             @endif
         </a>
 
-        <nav class="ent-nav" aria-label="主要导航">
+        <nav class="ent-nav {{ $siteName === '猎风 GEO' ? 'lf-primary-nav' : '' }}" aria-label="主要导航">
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}" class="{{ $isHome ? 'is-active' : '' }}">首页</a>
             <a href="{{ route('site.home').'#services' }}">服务</a>
+            <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
+            <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">智能系统与模型</a>
+            <a href="{{ route('site.liefeng.solutions') }}" class="{{ request()->routeIs('site.liefeng.solutions') ? 'is-active' : '' }}">解决方案</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
             <a href="{{ route('site.home').'#updates' }}">团队动态</a>
             <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于我们</a>
@@ -101,6 +104,9 @@
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}">首页</a>
             <a href="{{ route('site.home').'#services' }}">服务</a>
+            <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
+            <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">智能系统与模型</a>
+            <a href="{{ route('site.liefeng.solutions') }}" class="{{ request()->routeIs('site.liefeng.solutions') ? 'is-active' : '' }}">解决方案</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
             <a href="{{ route('site.home').'#updates' }}">团队动态</a>
             <a href="{{ route('site.about') }}">关于我们</a>

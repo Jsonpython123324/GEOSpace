@@ -1,0 +1,71 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Models\SiteSetting;
+use App\Support\Site\SiteSettingsBag;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class LiefengOfferPagesTest extends TestCase
+{
+    use RefreshDatabase;
+
+    public function test_branded_homepage_links_to_three_distinct_service_pages(): void
+    {
+        $this->activateLiefeng();
+
+        $homepage = $this->get(route('site.home'))->assertOk();
+
+        foreach (['fde', 'systems', 'solutions'] as $page) {
+            $homepage->assertSee('href="'.route('site.liefeng.'.$page).'"', false);
+        }
+
+        $this->get(route('site.liefeng.fde'))
+            ->assertOk()
+            ->assertSee('FDE 联合实施 - 猎风 GEO')
+            ->assertSee('一起定义问题，一起交付流程')
+            ->assertSee('目标问题与可见性基线');
+
+        $this->get(route('site.liefeng.systems'))
+            ->assertOk()
+            ->assertSee('智能系统与模型 - 猎风 GEO')
+            ->assertSee('Embedding 模型用于语义检索')
+            ->assertSee('模型能力取决于实际接入的服务和权限');
+
+        $this->get(route('site.liefeng.solutions'))
+            ->assertOk()
+            ->assertSee('解决方案 - 猎风 GEO')
+            ->assertSee('企业品牌表达')
+            ->assertSee('多站点内容运营');
+
+        foreach (['/fde', '/intelligent-systems', '/solutions'] as $path) {
+            $this->get(route('site.sitemap.text'))->assertSee($path);
+            $this->get(route('site.llms'))->assertSee($path);
+            $this->get(route('site.sitemap'))->assertSee($path);
+        }
+
+        $this->get(route('site.liefeng.sitemap'))->assertOk()->assertSee('/fde');
+    }
+
+    public function test_service_pages_are_not_exposed_for_other_site_names(): void
+    {
+        $this->get(route('site.liefeng.fde'))->assertNotFound();
+        $this->get(route('site.liefeng.systems'))->assertNotFound();
+        $this->get(route('site.liefeng.solutions'))->assertNotFound();
+        $this->get(route('site.liefeng.sitemap'))->assertNotFound();
+    }
+
+    private function activateLiefeng(): void
+    {
+        SiteSetting::query()->updateOrCreate(
+            ['setting_key' => 'site_name'],
+            ['setting_value' => '猎风 GEO'],
+        );
+        SiteSetting::query()->updateOrCreate(
+            ['setting_key' => 'active_theme'],
+            ['setting_value' => 'geoflow-template-21-enterprise-signature'],
+        );
+        SiteSettingsBag::forget();
+    }
+}

@@ -11,6 +11,7 @@
     @if($siteName === '猎风 GEO')
         <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng.css') }}?v=20261128i">
         <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-night.css') }}?v=20261128b">
+        <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-offer.css') }}?v=20261130a">
     @endif
     <script src="{{ asset('js/lucide.min.js') }}" defer></script>
     @if(!empty($headAnalyticsCode))

@@ -75,6 +75,7 @@ use App\Http\Controllers\Site\CategoryController as SiteCategoryController;
 use App\Http\Controllers\Site\HomeController;
 use App\Http\Controllers\Site\HostedAssetController;
 use App\Http\Controllers\Site\LeadFormController as SiteLeadFormController;
+use App\Http\Controllers\Site\LiefengPageController;
 use App\Http\Controllers\Site\LinkPoolEventController;
 use App\Http\Controllers\Site\SiteDiscoveryController;
 use App\Http\Controllers\Site\ThemeRevisionAssetController;
@@ -101,10 +102,14 @@ Route::get('/app', function () {
 Route::middleware(['site.locale', 'site.view_log'])->group(function (): void {
     Route::get('/', [HomeController::class, 'index'])->name('site.home');
     Route::get('/about', [AboutController::class, 'index'])->name('site.about');
+    Route::get('/fde', [LiefengPageController::class, 'fde'])->name('site.liefeng.fde');
+    Route::get('/intelligent-systems', [LiefengPageController::class, 'systems'])->name('site.liefeng.systems');
+    Route::get('/solutions', [LiefengPageController::class, 'solutions'])->name('site.liefeng.solutions');
     Route::get('/robots.txt', [SiteDiscoveryController::class, 'robots'])->name('site.robots');
     Route::get('/llms.txt', [SiteDiscoveryController::class, 'llms'])->name('site.llms');
     Route::get('/sitemap.txt', [SiteDiscoveryController::class, 'sitemapText'])->name('site.sitemap.text');
     Route::get('/sitemap.xml', [SiteDiscoveryController::class, 'sitemap'])->name('site.sitemap');
+    Route::get('/sitemaps/liefeng.xml', [SiteDiscoveryController::class, 'liefengSitemap'])->name('site.liefeng.sitemap');
     Route::get('/sitemaps/topics-{page}.xml', [SiteDiscoveryController::class, 'topicSitemapShard'])->whereNumber('page')->name('site.topics.sitemap');
     Route::get('/sitemaps/pages-{page}.xml', [SiteDiscoveryController::class, 'sitemapShard'])
         ->whereNumber('page')

@@ -59,6 +59,17 @@
     </div>
 </section>
 
+<section class="lf-explore" aria-labelledby="lf-explore-title">
+    <div class="ent-shell">
+        <div class="lf-explore__head"><span class="lf-kicker">EXPLORE LIEFENG</span><h2 id="lf-explore-title">从方法，到系统，<br><em>再到你的场景。</em></h2><p>找到与你当前阶段最相关的一条路径，继续了解猎风如何把品牌信息变成可运营的知识资产。</p></div>
+        <div class="lf-explore__links">
+            <a href="{{ route('site.liefeng.fde') }}"><span class="lf-explore__number">01 / SERVICE</span><strong>FDE 联合实施</strong><span>让工程能力进入业务现场</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a href="{{ route('site.liefeng.systems') }}"><span class="lf-explore__number">02 / PLATFORM</span><strong>智能系统与模型</strong><span>把模型接入可信内容流程</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a href="{{ route('site.liefeng.solutions') }}"><span class="lf-explore__number">03 / SOLUTIONS</span><strong>解决方案</strong><span>围绕真实场景设计答案路径</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</section>
+
 <section class="lf-section" id="services">
     <div class="ent-shell">
         <div class="lf-section__head">

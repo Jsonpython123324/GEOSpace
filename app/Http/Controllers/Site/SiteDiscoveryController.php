@@ -66,6 +66,9 @@ final class SiteDiscoveryController extends Controller
         $lines[] = '## Site';
         $lines[] = '';
         $lines[] = '- [Home]('.$this->urls->home().'): The public site homepage.';
+        foreach ($this->liefengPageUrls() as $label => $url) {
+            $lines[] = '- ['.$label.']('.$url.'): A LieFeng GEO service page.';
+        }
         $lines[] = '- [XML Sitemap]('.$this->urls->sitemap().'): Canonical URLs and verified last modification timestamps for search engines.';
         $lines[] = '- [Text Sitemap]('.$this->urls->sitemapText().'): One canonical URL per line for simple sitemap consumers.';
         $lines[] = '';
@@ -123,6 +126,7 @@ final class SiteDiscoveryController extends Controller
     public function sitemapText(): Response
     {
         $lines = [$this->urls->home()];
+        array_push($lines, ...array_values($this->liefengPageUrls()));
         if ($this->indexingAllowed()) {
             $articles = $this->withPermalinkRelations($this->siteArticles->query())
                 ->orderByDesc('published_at')
@@ -155,11 +159,14 @@ final class SiteDiscoveryController extends Controller
         $urls = [];
         if ($this->indexingAllowed()) {
             $articleCount = $this->siteArticles->query()->count();
-            if ($articleCount + 1 + $this->topicUrlCount() > $this->primarySitemapInlineLimit()) {
+            if ($articleCount + 1 + count($this->liefengPageUrls()) + $this->topicUrlCount() > $this->primarySitemapInlineLimit()) {
                 return $this->sitemapIndex($articleCount);
             }
 
             $urls[] = ['loc' => $this->urls->home(), 'lastmod' => null];
+            foreach ($this->liefengPageUrls() as $url) {
+                $urls[] = ['loc' => $url, 'lastmod' => null];
+            }
             $articles = $this->withPermalinkRelations($this->siteArticles->query())
                 ->orderByDesc('published_at')
                 ->orderByDesc('id')
@@ -185,6 +192,17 @@ final class SiteDiscoveryController extends Controller
         return $this->urlSetResponse($urls);
     }
 
+    public function liefengSitemap(): Response
+    {
+        $pages = $this->liefengPageUrls();
+        abort_if($pages === [], 404);
+
+        return $this->urlSetResponse(array_map(
+            static fn (string $url): array => ['loc' => $url, 'lastmod' => null],
+            array_values($pages),
+        ));
+    }
+
     public function sitemapShard(int $page): Response|StreamedResponse
     {
         abort_unless($page > 0, 404);
@@ -192,7 +210,7 @@ final class SiteDiscoveryController extends Controller
         $articleCount = $this->indexingAllowed() ? $this->siteArticles->query()->count() : 0;
         if ($this->currentSite->isPrimary()
             && $page === 1
-            && $articleCount + 1 + $this->topicUrlCount() <= $this->primarySitemapInlineLimit()) {
+            && $articleCount + 1 + count($this->liefengPageUrls()) + $this->topicUrlCount() <= $this->primarySitemapInlineLimit()) {
             return $this->sitemap();
         }
 
@@ -318,6 +336,13 @@ final class SiteDiscoveryController extends Controller
                     'UTF-8'
                 ).'</loc></sitemap>'."\n";
             }
+            if ($this->liefengPageUrls() !== []) {
+                $body .= '  <sitemap><loc>'.htmlspecialchars(
+                    $this->urls->url('/sitemaps/liefeng.xml'),
+                    ENT_XML1 | ENT_QUOTES,
+                    'UTF-8'
+                ).'</loc></sitemap>'."\n";
+            }
         }
         if ($this->indexingAllowed()) {
             $manifest = app(TopicSitemapManifest::class)->current($this->topicSiteKey());
@@ -373,6 +398,20 @@ final class SiteDiscoveryController extends Controller
     private function sitemapUrlLimit(): int
     {
         return min(50000, max(2, (int) config('geoflow.hosted_sites.sitemap_url_limit', 50000)));
+    }
+
+    /** @return array<string, string> */
+    private function liefengPageUrls(): array
+    {
+        if ($this->currentSite->isHosted() || SiteSettingsBag::get('site_name', '') !== '猎风 GEO') {
+            return [];
+        }
+
+        return [
+            'FDE 联合实施' => $this->urls->url('/fde'),
+            '智能系统与模型' => $this->urls->url('/intelligent-systems'),
+            '解决方案' => $this->urls->url('/solutions'),
+        ];
     }
 
     private function indexingAllowed(): bool
