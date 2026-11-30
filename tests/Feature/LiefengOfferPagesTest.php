@@ -23,6 +23,9 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('找到下一项')
             ->assertSee('团队成员访问 Skill Atlas')
             ->assertSee('liefeng-studio.css', false)
+            ->assertSee('data-lf-nav-group', false)
+            ->assertSee('定制企业 Skills')
+            ->assertSee('href="'.route('site.liefeng.skills').'"', false)
             ->assertSee('href="'.route('site.home').'#capabilities"', false);
 
         foreach (['fde', 'systems', 'solutions'] as $page) {
@@ -33,7 +36,18 @@ class LiefengOfferPagesTest extends TestCase
             ->assertOk()
             ->assertSee('FDE 联合实施 - 猎风 GEO')
             ->assertSee('一起定义问题，一起交付流程')
-            ->assertSee('目标问题与可见性基线');
+            ->assertSee('目标问题与可见性基线')
+            ->assertSee('把企业方法，变成 AI 可调用的 Skills。')
+            ->assertSee('href="'.route('site.liefeng.skills').'"', false);
+
+        $this->get(route('site.liefeng.skills'))
+            ->assertOk()
+            ->assertSee('定制企业 Skills - 猎风 GEO')
+            ->assertSee('让 AI 按企业方法，')
+            ->assertSee('先从三个具体场景开始。')
+            ->assertSee('谈谈你的业务任务，')
+            ->assertSee('任务清单与适用边界')
+            ->assertSee('不会自动改变公开大模型的训练内容');
 
         $this->get(route('site.liefeng.systems'))
             ->assertOk()
@@ -47,7 +61,7 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('企业品牌表达')
             ->assertSee('多站点内容运营');
 
-        foreach (['/fde', '/intelligent-systems', '/solutions'] as $path) {
+        foreach (['/fde', '/fde/enterprise-skills', '/intelligent-systems', '/solutions'] as $path) {
             $this->get(route('site.sitemap.text'))->assertSee($path);
             $this->get(route('site.llms'))->assertSee($path);
             $this->get(route('site.sitemap'))->assertSee($path);
@@ -60,6 +74,7 @@ class LiefengOfferPagesTest extends TestCase
     {
         $this->get(route('site.home'))->assertOk()->assertDontSee('data-lf-atlas-search', false);
         $this->get(route('site.liefeng.fde'))->assertNotFound();
+        $this->get(route('site.liefeng.skills'))->assertNotFound();
         $this->get(route('site.liefeng.systems'))->assertNotFound();
         $this->get(route('site.liefeng.solutions'))->assertNotFound();
         $this->get(route('site.liefeng.sitemap'))->assertNotFound();

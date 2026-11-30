@@ -13,6 +13,10 @@ class LiefengPageController extends Controller
             'title' => 'FDE 联合实施',
             'description' => '猎风 GEO 的 FDE 联合实施服务：从业务问题、品牌事实和内容工作流出发，把 GEO 方法落到团队日常运营中。',
         ],
+        'skills' => [
+            'title' => '定制企业 Skills',
+            'description' => '猎风 FDE 定制企业 Skills：将企业知识、工作流程、工具权限和审核规则整理为可测试、可维护的 AI 工作能力。',
+        ],
         'systems' => [
             'title' => '智能系统与模型',
             'description' => '了解 GEOSpace 如何连接品牌知识、外部模型、内容审核、多渠道分发和可见性复盘。',
@@ -26,6 +30,11 @@ class LiefengPageController extends Controller
     public function fde(): View
     {
         return $this->render('fde');
+    }
+
+    public function skills(): View
+    {
+        return $this->render('skills');
     }
 
     public function systems(): View

@@ -409,6 +409,7 @@ final class SiteDiscoveryController extends Controller
 
         return [
             'FDE 联合实施' => $this->urls->url('/fde'),
+            '定制企业 Skills' => $this->urls->url('/fde/enterprise-skills'),
             '智能系统与模型' => $this->urls->url('/intelligent-systems'),
             '解决方案' => $this->urls->url('/solutions'),
         ];

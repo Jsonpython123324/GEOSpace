@@ -55,3 +55,17 @@
         search.focus({ preventScroll: true });
     });
 })();
+
+(() => {
+    const navGroup = document.querySelector('[data-lf-nav-group]');
+    if (!navGroup) return;
+
+    document.addEventListener('click', (event) => {
+        if (!navGroup.contains(event.target)) navGroup.open = false;
+    });
+    navGroup.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        navGroup.open = false;
+        navGroup.querySelector('summary')?.focus();
+    });
+})();

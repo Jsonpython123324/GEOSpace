@@ -23,6 +23,25 @@
             'outcomes' => ['目标问题与可见性基线', '品牌事实与证据清单', '内容及审核工作流', '发布与复盘节奏'],
             'note' => '具体协作范围在项目启动前共同确认；页面所述为服务方法，不代表已完成的客户案例。',
         ],
+        'skills' => [
+            'eyebrow' => 'FDE / ENTERPRISE SKILLS',
+            'lead' => '让 AI 按企业方法，',
+            'accent' => '完成具体任务。',
+            'intro' => '猎风 FDE 与企业团队共同把经确认的知识、操作步骤、工具权限和审核规则整理为可复用的 Skills。授权的 AI 助手可以按这些规则处理任务，员工仍掌握关键判断与发布决定。',
+            'diagram' => ['企业知识', '任务规则', '工具边界', '人工复核'],
+            'statement' => '企业 Skill 是可维护的工作说明与能力接口，让 AI 在具体任务中遵循企业的事实和流程。',
+            'sectionLabel' => 'HOW WE BUILD',
+            'sectionTitle' => '从业务任务，做成可验证的 Skill',
+            'sectionCopy' => '先选择重复、边界清楚的任务，再与业务负责人定义输入、资料来源、操作步骤、工具权限和失败时的处理方式。每项 Skill 都经过真实任务测试与人工验收。',
+            'steps' => [
+                ['选择高价值任务', '从品牌问答、销售资料检索、内容起草或内部知识查询中选择场景，确认使用者和成功标准。'],
+                ['封装知识与流程', '整理可信来源、任务指令、输出格式与工具调用边界，明确哪些动作必须由人审批。'],
+                ['试运行与持续维护', '用典型问题和异常情况测试结果，记录错误、版本与负责人，再接入获授权的 AI 工作环境。'],
+            ],
+            'outcomeTitle' => '交付的是可运营的能力',
+            'outcomes' => ['任务清单与适用边界', '企业 Skill 说明及版本', '知识来源与权限配置', '测试用例及人工验收规则'],
+            'note' => 'Skill 只在实际接入且获授权的 AI 工作环境中生效；它不会自动改变公开大模型的训练内容或保证品牌排名。公开可见性仍需配合 GEO 内容与分发建设。',
+        ],
         'systems' => [
             'eyebrow' => 'GEOSPACE / INTELLIGENT SYSTEMS',
             'lead' => '把模型接入',
@@ -64,6 +83,7 @@
     };
     $relatedOffers = [
         'fde' => ['label' => 'FDE 联合实施', 'description' => '工程师与业务团队一起落地。'],
+        'skills' => ['label' => '定制企业 Skills', 'description' => '让 AI 按企业知识和流程完成任务。'],
         'systems' => ['label' => '智能系统与模型', 'description' => '了解 GEOSpace 的内容运营链路。'],
         'solutions' => ['label' => '解决方案', 'description' => '从品牌场景选择建设路径。'],
     ];
@@ -96,6 +116,15 @@
         <div class="ent-shell"><span class="lf-kicker">THE POINT OF VIEW</span><p>{{ $offer['statement'] }}</p></div>
     </section>
 
+    @if($offerPage === 'fde')
+        <aside class="lf-offer__skills-link" aria-labelledby="lf-fde-skills-title">
+            <div class="ent-shell lf-offer__skills-link-inner">
+                <div><span class="lf-kicker">FDE / ENTERPRISE SKILLS</span><h2 id="lf-fde-skills-title">把企业方法，变成 AI 可调用的 Skills。</h2><p>从企业知识、业务流程到审核边界，和团队一起设计可测试、可维护的 AI 工作能力。</p></div>
+                <a href="{{ route('site.liefeng.skills') }}">了解定制企业 Skills <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+        </aside>
+    @endif
+
     <section class="lf-offer__approach" id="approach">
         <div class="ent-shell">
             <div class="lf-offer__section-head"><span class="lf-kicker">{{ $offer['sectionLabel'] }}</span><h2>{{ $offer['sectionTitle'] }}</h2><p>{{ $offer['sectionCopy'] }}</p></div>
@@ -106,6 +135,19 @@
             </div>
         </div>
     </section>
+
+    @if($offerPage === 'skills')
+        <section class="lf-offer__scenarios" aria-labelledby="lf-skills-scenarios-title">
+            <div class="ent-shell">
+                <div class="lf-offer__scenarios-head"><span class="lf-kicker">START WITH A REAL TASK</span><h2 id="lf-skills-scenarios-title">先从三个具体场景开始。</h2><p>以下是适合评估的起点。实际设计需要根据企业资料、使用环境和权限确定。</p></div>
+                <div class="lf-offer__scenarios-grid">
+                    <article><span>01 / ANSWER</span><h3>品牌与售前问答</h3><p>依据核准的服务资料和证据起草回答，标出缺失信息，交由业务人员确认。</p></article>
+                    <article><span>02 / CREATE</span><h3>内容生产协作</h3><p>从任务简报生成提纲和草稿，附上事实来源与待核查项，再进入人工审核。</p></article>
+                    <article><span>03 / FIND</span><h3>内部知识检索</h3><p>按员工问题检索当前版本的流程文档；找不到可靠依据时，转给责任人处理。</p></article>
+                </div>
+            </div>
+        </section>
+    @endif
 
     <section class="lf-offer__output">
         <div class="ent-shell lf-offer__output-inner">

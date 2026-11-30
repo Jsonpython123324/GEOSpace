@@ -9,6 +9,7 @@
         ['group' => '分发', 'title' => '站点与渠道分发', 'description' => '把已审核的内容发布到官网与已连接渠道，保留版本和发布记录。', 'href' => route('site.liefeng.systems'), 'mark' => '07'],
         ['group' => '衡量', 'title' => '可见性复盘', 'description' => '持续观察提及、引用、访问和有效咨询，决定下一轮优化方向。', 'href' => route('site.home').'#services', 'mark' => '08'],
         ['group' => '交付', 'title' => 'FDE 联合实施', 'description' => '让工程与业务团队共同建立可以持续运行的 GEO 工作方式。', 'href' => route('site.liefeng.fde'), 'mark' => '09'],
+        ['group' => '交付', 'title' => '定制企业 Skills', 'description' => '把企业知识、任务规则和审核边界封装为可测试的 AI 工作能力。', 'href' => route('site.liefeng.skills'), 'mark' => '10'],
     ];
 @endphp
 

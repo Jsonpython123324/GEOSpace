@@ -18,6 +18,17 @@
 .lf-site .lf-admin-entry { background: var(--lf-black); color: #fff !important; }
 .lf-site .lf-admin-entry:hover { background: #343a36; }
 .lf-site .lf-admin-entry svg { color: #fff; }
+.lf-site .lf-nav-group { position: relative; }
+.lf-site .lf-nav-group summary { display: flex; align-items: center; gap: 7px; padding-block: 19px; color: #151716; cursor: pointer; list-style: none; }
+.lf-site .lf-nav-group summary::-webkit-details-marker { display: none; }
+.lf-site .lf-nav-group summary span { display: inline-block; color: #697168; font-size: 17px; line-height: .7; transition: transform .2s ease; }
+.lf-site .lf-nav-group[open] summary span { transform: rotate(180deg); }
+.lf-site .lf-nav-group summary.is-active { font-weight: 750; }
+.lf-site .lf-nav-group__menu { position: absolute; top: calc(100% - 1px); left: -22px; z-index: 10; min-width: 218px; padding: 8px; border: 1px solid #d8dcd7; background: #fff; box-shadow: 0 20px 45px rgba(22,28,23,.13); }
+.lf-site .ent-nav .lf-nav-group__menu a { display: block; padding: 13px 14px; color: #29312a; }
+.lf-site .ent-nav .lf-nav-group__menu a:hover, .lf-site .ent-nav .lf-nav-group__menu a.is-active { background: #f1f2ed; }
+.lf-site .ent-nav .lf-nav-group__menu a::after { display: none; }
+.lf-site .ent-mobile-nav .lf-mobile-subnav { padding-left: 22px; color: #515c52; font-size: 14px; }
 .lf-site :focus-visible { outline: 2px solid #101311; outline-offset: 3px; box-shadow: none; }
 .lf-site .lf-kicker { color: #5d645f; font-size: 12px; letter-spacing: .16em; }
 
@@ -168,6 +179,22 @@
 .lf-site .lf-offer__node small { color: #788379; }
 .lf-site .lf-offer__manifesto { background: #eae3aa; }
 .lf-site .lf-offer__manifesto p { color: #20261f; }
+.lf-site .lf-offer__skills-link { padding: 72px 0; background: #f4f5ef; }
+.lf-site .lf-offer__skills-link-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 45px; }
+.lf-site .lf-offer__skills-link h2 { max-width: 760px; margin: 18px 0; color: #1d241e; font-size: clamp(32px, 3.5vw, 53px); font-weight: 640; line-height: 1.2; letter-spacing: -.055em; }
+.lf-site .lf-offer__skills-link p { max-width: 650px; margin: 0; color: #626d63; font-size: 16px; line-height: 1.8; }
+.lf-site .lf-offer__skills-link a { display: inline-flex; align-items: center; gap: 15px; padding: 16px 20px; background: #1b211c; color: #fff; font-size: 15px; white-space: nowrap; }
+.lf-site .lf-offer__skills-link a:hover { background: #343e35; }
+.lf-site .lf-offer__skills-link svg { width: 17px; height: 17px; }
+.lf-site .lf-offer__scenarios { padding: clamp(80px, 9vw, 130px) 0; background: #f3f4ef; }
+.lf-site .lf-offer__scenarios-head { display: grid; grid-template-columns: 1fr 2fr; gap: 18px 50px; margin-bottom: 48px; }
+.lf-site .lf-offer__scenarios-head h2 { margin: 0; color: #1b221c; font-size: clamp(35px, 4vw, 58px); font-weight: 640; line-height: 1.2; letter-spacing: -.06em; }
+.lf-site .lf-offer__scenarios-head p { grid-column: 2; max-width: 650px; margin: 0; color: #606b61; font-size: 16px; line-height: 1.75; }
+.lf-site .lf-offer__scenarios-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.lf-site .lf-offer__scenarios-grid article { min-height: 255px; padding: 25px; border: 1px solid #d7ddd4; background: #fff; }
+.lf-site .lf-offer__scenarios-grid article > span { color: #697569; font-size: 12px; letter-spacing: .13em; }
+.lf-site .lf-offer__scenarios-grid h3 { margin: 48px 0 14px; color: #1d241e; font-size: 24px; font-weight: 670; }
+.lf-site .lf-offer__scenarios-grid p { margin: 0; color: #657065; font-size: 15px; line-height: 1.75; }
 .lf-site .lf-offer__approach { background: #fff; }
 .lf-site .lf-offer__section-head h2, .lf-site .lf-offer__step h3 { color: #1b221c; }
 .lf-site .lf-offer__section-head p, .lf-site .lf-offer__step p { color: #657065; }
@@ -217,6 +244,13 @@
     .lf-atlas__head { grid-template-columns: 1fr; gap: 18px; }
     .lf-atlas__head p { max-width: 650px; }
     .lf-atlas__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lf-site .lf-offer__skills-link-inner { grid-template-columns: 1fr; align-items: start; gap: 25px; }
+    .lf-site .lf-offer__skills-link a { justify-self: start; }
+    .lf-site .lf-offer__scenarios-head { grid-template-columns: 1fr; }
+    .lf-site .lf-offer__scenarios-head p { grid-column: 1; }
+    .lf-site .lf-offer__scenarios-grid { grid-template-columns: 1fr; }
+    .lf-site .lf-offer__scenarios-grid article { min-height: 0; }
+    .lf-site .lf-offer__scenarios-grid h3 { margin-top: 26px; }
 }
 @media (max-width: 760px) {
     .lf-site .lf-hero { display: flex; }

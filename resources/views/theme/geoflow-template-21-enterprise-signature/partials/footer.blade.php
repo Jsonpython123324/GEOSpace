@@ -9,6 +9,7 @@
             <a href="{{ route('site.home').'#services' }}">服务方法</a>
             <a href="{{ route('site.home').'#capabilities' }}">能力图谱</a>
             <a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a>
+            <a href="{{ route('site.liefeng.skills') }}">定制企业 Skills</a>
             <a href="{{ route('site.liefeng.systems') }}">智能系统与模型</a>
             <a href="{{ route('site.liefeng.solutions') }}">解决方案</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>

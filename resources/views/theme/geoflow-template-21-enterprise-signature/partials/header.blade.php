@@ -39,7 +39,13 @@
             <a href="{{ route('site.home') }}" class="{{ $isHome ? 'is-active' : '' }}">首页</a>
             <a href="{{ route('site.home').'#services' }}">服务</a>
             <a href="{{ route('site.home').'#capabilities' }}">能力图谱</a>
-            <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
+            <details class="lf-nav-group" data-lf-nav-group>
+                <summary class="{{ request()->routeIs('site.liefeng.fde', 'site.liefeng.skills') ? 'is-active' : '' }}">FDE 服务 <span aria-hidden="true">⌄</span></summary>
+                <div class="lf-nav-group__menu">
+                    <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
+                    <a href="{{ route('site.liefeng.skills') }}" class="{{ request()->routeIs('site.liefeng.skills') ? 'is-active' : '' }}">定制企业 Skills</a>
+                </div>
+            </details>
             <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">智能系统与模型</a>
             <a href="{{ route('site.liefeng.solutions') }}" class="{{ request()->routeIs('site.liefeng.solutions') ? 'is-active' : '' }}">解决方案</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
@@ -107,6 +113,7 @@
             <a href="{{ route('site.home').'#services' }}">服务</a>
             <a href="{{ route('site.home').'#capabilities' }}">能力图谱</a>
             <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
+            <a href="{{ route('site.liefeng.skills') }}" class="lf-mobile-subnav {{ request()->routeIs('site.liefeng.skills') ? 'is-active' : '' }}">定制企业 Skills</a>
             <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">智能系统与模型</a>
             <a href="{{ route('site.liefeng.solutions') }}" class="{{ request()->routeIs('site.liefeng.solutions') ? 'is-active' : '' }}">解决方案</a>
             <a href="{{ route('site.home').'#projects' }}">团队项目</a>
