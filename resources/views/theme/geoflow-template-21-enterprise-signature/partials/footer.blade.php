@@ -6,16 +6,9 @@
             <p>围绕可被核实的品牌信息，建设更容易被 AI 发现、理解与引用的内容资产。</p>
         </div>
         <div class="lf-footer__links">
-            <a href="{{ route('site.home').'#services' }}">服务方法</a>
-            <a href="{{ route('site.home').'#capabilities' }}">能力图谱</a>
-            <a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a>
-            <a href="{{ route('site.liefeng.skills') }}">定制企业 Skills</a>
-            <a href="{{ route('site.liefeng.systems') }}">智能系统与模型</a>
-            <a href="{{ route('site.liefeng.solutions') }}">解决方案</a>
-            <a href="{{ route('site.home').'#projects' }}">团队项目</a>
-            <a href="{{ route('site.home').'#updates' }}">团队动态</a>
-            <a href="{{ route('site.about') }}">关于我们</a>
-            <a href="{{ route('site.home').'#contact' }}">联系团队</a>
+            <div><h3>服务与方案</h3><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a><a href="{{ route('site.liefeng.skills') }}">定制企业 Skills</a></div>
+            <div><h3>产品与研究</h3><a href="{{ route('site.liefeng.systems') }}">GEOSpace</a><a href="{{ route('site.home').'#capabilities' }}">能力图谱</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a></div>
+            <div><h3>猎风团队</h3><a href="{{ route('site.about') }}">关于猎风</a><a href="{{ route('site.home').'#contact' }}">讨论项目</a></div>
         </div>
         @include('site.partials.friend-links')
         <div class="lf-footer__bottom">

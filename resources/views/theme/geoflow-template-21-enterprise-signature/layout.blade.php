@@ -12,8 +12,8 @@
         <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng.css') }}?v=20261128i">
         <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-night.css') }}?v=20261128b">
         <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-offer.css') }}?v=20261130a">
-        <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-studio.css') }}?v=20261130a">
-        <script src="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-studio.js') }}?v=20261130a" defer></script>
+        <link rel="stylesheet" href="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-studio.css') }}?v=20261201a">
+        <script src="{{ asset('themes/geoflow-template-21-enterprise-signature/liefeng-studio.js') }}?v=20261201a" defer></script>
     @endif
     <script src="{{ asset('js/lucide.min.js') }}" defer></script>
     @if(!empty($headAnalyticsCode))

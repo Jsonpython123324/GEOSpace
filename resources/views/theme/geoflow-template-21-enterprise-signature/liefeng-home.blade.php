@@ -38,7 +38,7 @@
             <p class="lf-hero__overline">品牌信息工程 · 生成式搜索可见性</p>
             <h1>让品牌信息<br><em>有坐标。</em></h1>
             <p class="lf-hero__statement">让每一次引用，都有依据。</p>
-            <p class="lf-lead">猎风 GEO 将分散的品牌事实，组织成可理解、可引用、可持续更新的知识空间。以诊断、内容工程与持续复盘，建立值得信任的 AI 搜索存在感。</p>
+            <p class="lf-lead">一个品牌被 AI 提及时，答案从哪里来？猎风把用户真实提问、企业可核实的事实与公开内容连接起来，让团队知道该回答什么、依据是什么、发布后怎样修正。</p>
             <div class="lf-actions">
                 <a class="lf-button lf-button--solid" href="#contact">讨论你的品牌 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
                 <a class="lf-button lf-button--outline" href="#services">探索服务路径 <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
@@ -56,49 +56,48 @@
 <section class="lf-statement">
     <div class="ent-shell lf-statement__inner">
         <span class="lf-kicker">THE LIEFENG APPROACH</span>
-        <p>大模型如何理解一个品牌，取决于它能找到什么、读懂什么，以及能否<span>核实这些信息。</span></p>
+        <p>先找到客户真正会问的问题，再决定该整理哪份资料、建设哪一页内容。<span>这是猎风每个项目的起点。</span></p>
         <a href="{{ route('site.about') }}" aria-label="了解猎风 GEO 的工作原则"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
     </div>
 </section>
 
 <section class="lf-explore" aria-labelledby="lf-explore-title">
     <div class="ent-shell">
-        <div class="lf-explore__head"><span class="lf-kicker">EXPLORE LIEFENG</span><h2 id="lf-explore-title">从方法，到系统，<br><em>再到你的场景。</em></h2><p>找到与你当前阶段最相关的一条路径，继续了解猎风如何把品牌信息变成可运营的知识资产。</p></div>
+        <div class="lf-explore__head"><span class="lf-kicker">START WITH THE PROBLEM</span><h2 id="lf-explore-title">你现在卡在<br><em>哪一步？</em></h2><p>不同问题需要不同的入口。先看清阻碍，再决定是做 GEO、整理知识，还是把 AI 接进工作流。</p></div>
         <div class="lf-explore__links">
-            <a href="{{ route('site.liefeng.fde') }}"><span class="lf-explore__number">01 / SERVICE</span><strong>FDE 联合实施</strong><span>让工程能力进入业务现场</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-            <a href="{{ route('site.liefeng.systems') }}"><span class="lf-explore__number">02 / PLATFORM</span><strong>智能系统与模型</strong><span>把模型接入可信内容流程</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-            <a href="{{ route('site.liefeng.solutions') }}"><span class="lf-explore__number">03 / SOLUTIONS</span><strong>解决方案</strong><span>围绕真实场景设计答案路径</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a href="{{ route('site.liefeng.solutions') }}"><span class="lf-explore__number">01 / VISIBILITY</span><strong>客户提问时，品牌没有出现</strong><span>从问题地图与可见性诊断开始</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a href="{{ route('site.liefeng.systems') }}"><span class="lf-explore__number">02 / KNOWLEDGE</span><strong>资料很多，答案却不一致</strong><span>把事实、来源和审核放进同一条链路</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a href="{{ route('site.liefeng.skills') }}"><span class="lf-explore__number">03 / EXECUTION</span><strong>接入了 AI，却难以真正复用</strong><span>用企业 Skills 固化任务与边界</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</section>
+
+<section class="lf-section" id="services">
+    <div class="ent-shell">
+        <div class="lf-section__head ent-reveal">
+            <div><span class="lf-kicker">01 / WAYS TO WORK TOGETHER</span><h2>三种合作方式，<span>从不同起点进入。</span></h2></div>
+            <p>服务按当前问题组织。每项工作都以明确的输入、可检查的交付物和下一步判断结束。</p>
+        </div>
+        <div class="lf-service-ledger">
+            <article class="lf-service-ledger__row"><span class="lf-service-ledger__index">01 / 看清位置</span><div><h3>AI 可见性诊断</h3><p>适合还不确定品牌在哪些提问中缺席、被谁引用的团队。用目标客户的真实问题建立基线，找到值得优先回答的空白。</p><small>交付 · 问题集 / 提及与引用记录 / 优先级清单</small></div><a href="{{ route('site.liefeng.solutions') }}" aria-label="了解 AI 可见性诊断方案"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-service-ledger__row"><span class="lf-service-ledger__index">02 / 建立依据</span><div><h3>品牌知识与内容工程</h3><p>适合资料分散、对外说法不一的团队。把产品、服务和证据整理成有版本的事实来源，再围绕客户问题建设页面与文章。</p><small>交付 · 事实档案 / 来源索引 / 内容结构与审核规则</small></div><a href="{{ route('site.liefeng.systems') }}" aria-label="了解品牌知识与内容工程"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-service-ledger__row"><span class="lf-service-ledger__index">03 / 交给团队</span><div><h3>FDE 与企业 Skills</h3><p>适合希望把 GEO 和 AI 从单次项目变成日常能力的团队。工程师与业务负责人一起设计工作流、技能边界、验收和交接。</p><small>交付 · 可运行流程 / 企业 Skill 规格 / 测试与复盘方法</small></div><a href="{{ route('site.liefeng.fde') }}" aria-label="了解 FDE 与企业 Skills"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
         </div>
     </div>
 </section>
 
 @include('theme.geoflow-template-21-enterprise-signature.partials.liefeng-capabilities')
 
-<section class="lf-section" id="services">
-    <div class="ent-shell">
-        <div class="lf-section__head ent-reveal">
-            <div><span class="lf-kicker">01 / WHAT WE DO</span><h2>从品牌事实到<span>可信答案</span></h2></div>
-            <p>一套有顺序、可执行、可复盘的 GEO 工作方法。每一步都有明确的输入、产出与判断依据。</p>
-        </div>
-        <div class="lf-card-grid lf-card-grid--four">
-            <article class="lf-card"><span class="lf-card__index">01 / DIAGNOSE</span><span class="lf-card__glyph" aria-hidden="true">↗</span><h3>AI 可见性诊断</h3><p>定义目标客户的真实提问，检查品牌信息在搜索及大模型回答中的可见情况，形成问题清单。</p><span class="lf-card__footer">找到品牌当前的位置</span></article>
-            <article class="lf-card"><span class="lf-card__index">02 / FOUNDATION</span><span class="lf-card__glyph" aria-hidden="true">✳</span><h3>品牌知识资产</h3><p>整理公司、服务、方法、常见问题和可核实证据，建立统一的事实来源与更新机制。</p><span class="lf-card__footer">形成可靠的事实基础</span></article>
-            <article class="lf-card"><span class="lf-card__index">03 / DISTRIBUTION</span><span class="lf-card__glyph" aria-hidden="true">↗</span><h3>内容工程与分发</h3><p>围绕用户问题组织文章和页面，审核事实与引用，再发布到适合被发现的自有渠道。</p><span class="lf-card__footer">让信息进入公开空间</span></article>
-            <article class="lf-card"><span class="lf-card__index">04 / INTELLIGENCE</span><span class="lf-card__glyph" aria-hidden="true">◉</span><h3>持续监测与迭代</h3><p>观察品牌提及、来源引用、自然访问和有效咨询，用变化指导下一轮内容与页面调整。</p><span class="lf-card__footer">用变化校准下一步</span></article>
-        </div>
-    </div>
-</section>
-
 <section class="lf-section lf-section--tint" id="projects">
     <div class="ent-shell">
         <div class="lf-section__head ent-reveal">
-            <div><span class="lf-kicker">02 / TEAM PROJECTS</span><h2>让方法在<span>项目中落地</span></h2></div>
-            <p>以下是猎风团队的内部实践与方法建设，当前不作为客户案例展示。</p>
+            <div><span class="lf-kicker">02 / WORK IN PROGRESS</span><h2>先把自己的<span>工作方式做出来。</span></h2></div>
+            <p>这里展示团队正在使用或建设的项目。项目状态如实标注，不作为客户效果案例。</p>
         </div>
         <div class="lf-card-grid lf-card-grid--three">
-            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 01</span><span class="lf-status">本地演示</span></div><h3>猎风 GEO 服务站</h3><p>把服务方法、团队介绍、知识文章和咨询入口组织为可浏览的品牌站点。</p><a href="{{ route('site.about') }}">查看团队介绍 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
-            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">内部建设</span></div><h3>品牌知识资产库</h3><p>整理猎风的定位、服务边界和常见问题，建立内容撰写前可核对的事实材料。</p><a href="{{ route('site.home').'#updates' }}">查看相关内容 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
-            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 03</span><span class="lf-status">方法验证</span></div><h3>AI 可见性基线</h3><p>设计问题集与记录方法，用品牌提及、引用来源及有效咨询观察后续变化。</p><a href="{{ route('site.home').'#contact' }}">交流诊断方法 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 01</span><span class="lf-status">团队工作台</span></div><h3>GEOSpace</h3><p>把品牌资料、模型辅助、人工审核、站点发布与记录连接起来，检验一条内容工作流能否持续运行。</p><a href="{{ route('site.liefeng.systems') }}">了解系统链路 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">团队内部</span></div><h3>Skill Atlas</h3><p>用于发现和研究 Agent Skills 的团队资源。当前需要团队帐号登录，公开页面展示的是猎风自己的服务能力。</p><a href="https://skill-atlas-anbeime-20261130.qweq2323.chatgpt.site/#explore" target="_blank" rel="noopener noreferrer">团队成员访问 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 03</span><span class="lf-status">持续建设</span></div><h3>猎风 GEO 服务站</h3><p>将服务边界、方法、研究笔记和咨询入口放到同一个公开站点，持续校对自己的品牌表达。</p><a href="{{ route('site.about') }}">认识猎风 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
         </div>
     </div>
 </section>
@@ -106,8 +105,8 @@
 <section class="lf-section" id="updates">
     <div class="ent-shell">
         <div class="lf-section__head ent-reveal">
-            <div><span class="lf-kicker">03 / JOURNAL</span><h2>持续记录，<span>持续校准</span></h2></div>
-            <p>围绕 GEO 方法、服务选择、衡量方式和知识建设，持续记录我们的思考。</p>
+            <div><span class="lf-kicker">03 / RESEARCH NOTES</span><h2>把判断过程<span>写出来。</span></h2></div>
+            <p>每篇笔记围绕一个具体问题：哪些事实值得公开、怎样衡量可见性，以及一项服务该如何验收。</p>
         </div>
         <div class="lf-update-list">
             @forelse($liefengArticles as $article)

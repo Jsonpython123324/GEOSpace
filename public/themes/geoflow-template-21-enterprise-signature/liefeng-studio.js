@@ -57,15 +57,19 @@
 })();
 
 (() => {
-    const navGroup = document.querySelector('[data-lf-nav-group]');
-    if (!navGroup) return;
+    const navGroups = [...document.querySelectorAll('[data-lf-nav-group]')];
+    if (!navGroups.length) return;
 
     document.addEventListener('click', (event) => {
-        if (!navGroup.contains(event.target)) navGroup.open = false;
+        navGroups.forEach((group) => {
+            if (!group.contains(event.target)) group.open = false;
+        });
     });
-    navGroup.addEventListener('keydown', (event) => {
-        if (event.key !== 'Escape') return;
-        navGroup.open = false;
-        navGroup.querySelector('summary')?.focus();
+    navGroups.forEach((group) => {
+        group.addEventListener('keydown', (event) => {
+            if (event.key !== 'Escape') return;
+            group.open = false;
+            group.querySelector('summary')?.focus();
+        });
     });
 })();

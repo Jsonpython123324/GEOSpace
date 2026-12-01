@@ -11,7 +11,7 @@ class LiefengOfferPagesTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_branded_homepage_links_to_three_distinct_service_pages(): void
+    public function test_branded_site_groups_navigation_and_explains_distinct_services(): void
     {
         $this->activateLiefeng();
 
@@ -24,6 +24,12 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('团队成员访问 Skill Atlas')
             ->assertSee('liefeng-studio.css', false)
             ->assertSee('data-lf-nav-group', false)
+            ->assertSee('服务与方案')
+            ->assertSee('研究与实践')
+            ->assertSee('GEOSpace')
+            ->assertSee('你现在卡在')
+            ->assertSee('三种合作方式')
+            ->assertSee('lf-service-ledger', false)
             ->assertSee('定制企业 Skills')
             ->assertSee('href="'.route('site.liefeng.skills').'"', false)
             ->assertSee('href="'.route('site.home').'#capabilities"', false);
@@ -35,6 +41,7 @@ class LiefengOfferPagesTest extends TestCase
         $this->get(route('site.liefeng.fde'))
             ->assertOk()
             ->assertSee('FDE 联合实施 - 猎风 GEO')
+            ->assertSee('适合这样的团队')
             ->assertSee('一起定义问题，一起交付流程')
             ->assertSee('目标问题与可见性基线')
             ->assertSee('把企业方法，变成 AI 可调用的 Skills。')
@@ -60,6 +67,12 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('解决方案 - 猎风 GEO')
             ->assertSee('企业品牌表达')
             ->assertSee('多站点内容运营');
+
+        $this->get(route('site.about'))
+            ->assertOk()
+            ->assertSee('一条好答案，')
+            ->assertSee('一条内容，先过三个问题。')
+            ->assertSee('我们先在自己的项目里实践。');
 
         foreach (['/fde', '/fde/enterprise-skills', '/intelligent-systems', '/solutions'] as $path) {
             $this->get(route('site.sitemap.text'))->assertSee($path);
