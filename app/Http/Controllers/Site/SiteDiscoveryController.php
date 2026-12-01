@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Site;
 
 use App\Http\Controllers\Controller;
 use App\Models\HostedSiteProfile;
+use App\Models\LeadForm;
 use App\Models\Topic;
 use App\Services\Site\ArticlePermalinkService;
 use App\Services\Site\SitemapManifest;
@@ -407,13 +408,22 @@ final class SiteDiscoveryController extends Controller
             return [];
         }
 
-        return [
+        $pages = [
             'FDE 联合实施' => $this->urls->url('/fde'),
             '定制企业 Skills' => $this->urls->url('/fde/enterprise-skills'),
             '探索技能 · Skill Atlas' => $this->urls->url('/fde/enterprise-skills/atlas'),
             '智能系统与模型' => $this->urls->url('/intelligent-systems'),
             '解决方案' => $this->urls->url('/solutions'),
         ];
+
+        if (Schema::hasTable('lead_forms') && LeadForm::query()
+            ->where('slug', 'liefeng-ai-diagnostic')
+            ->where('status', LeadForm::STATUS_ACTIVE)
+            ->exists()) {
+            $pages['AI 品牌诊断申请'] = $this->urls->form('liefeng-ai-diagnostic');
+        }
+
+        return $pages;
     }
 
     private function indexingAllowed(): bool

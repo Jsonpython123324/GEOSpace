@@ -19,6 +19,7 @@ class LiefengTeamSeederTest extends TestCase
 
         $this->assertSame(4, Article::query()->where('slug', 'like', 'liefeng-%')->count());
         $this->assertSame(1, LeadForm::query()->where('slug', 'liefeng-consultation')->count());
+        $this->assertSame(1, LeadForm::query()->where('slug', 'liefeng-ai-diagnostic')->count());
         $this->assertSame(
             'geoflow-template-21-enterprise-signature',
             SiteSetting::query()->where('setting_key', 'active_theme')->value('setting_value')
@@ -29,6 +30,7 @@ class LiefengTeamSeederTest extends TestCase
 
         $this->assertSame(4, Article::query()->where('slug', 'like', 'liefeng-%')->count());
         $this->assertSame(1, LeadForm::query()->where('slug', 'liefeng-consultation')->count());
+        $this->assertSame(1, LeadForm::query()->where('slug', 'liefeng-ai-diagnostic')->count());
         $this->assertSame('团队已编辑的标题', Article::query()->where('slug', 'liefeng-geo-method')->value('title'));
     }
 }

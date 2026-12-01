@@ -25,7 +25,7 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('liefeng-studio.css', false)
             ->assertSee('data-lf-nav-group', false)
             ->assertSee('服务与方案')
-            ->assertSee('研究与实践')
+            ->assertSee('团队与实践')
             ->assertSee('GEOSpace')
             ->assertSee('你现在卡在')
             ->assertSee('三种合作方式')

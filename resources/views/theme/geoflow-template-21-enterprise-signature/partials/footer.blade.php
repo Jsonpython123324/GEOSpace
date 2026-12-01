@@ -8,7 +8,7 @@
         <div class="lf-footer__links">
             <div><h3>服务与方案</h3><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a></div>
             <div><h3>企业 Skills 定制</h3><a href="{{ route('site.liefeng.skills') }}">定制服务</a><a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能</a><a href="{{ route('site.liefeng.atlas').'#how' }}">如何使用</a><a href="{{ route('site.liefeng.atlas').'#about' }}">关于项目</a></div>
-            <div><h3>猎风团队</h3><a href="{{ route('site.about') }}">关于猎风</a><a href="{{ route('site.home').'#contact' }}">讨论项目</a></div>
+            <div><h3>团队与实践</h3><a href="{{ route('site.about') }}">认识猎风</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a><a href="{{ route('site.home').'#contact' }}">联系团队</a></div>
         </div>
         @include('site.partials.friend-links')
         <div class="lf-footer__bottom">

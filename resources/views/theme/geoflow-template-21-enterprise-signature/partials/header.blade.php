@@ -56,14 +56,14 @@
                 </div>
             </details>
             <details class="lf-nav-group" data-lf-nav-group>
-                <summary>研究与实践 <span aria-hidden="true">⌄</span></summary>
+                <summary class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">团队与实践 <span aria-hidden="true">⌄</span></summary>
                 <div class="lf-nav-group__menu">
+                    <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">认识猎风 <small>团队与工作原则</small></a>
                     <a href="{{ route('site.home').'#capabilities' }}">能力图谱 <small>按任务探索猎风能力</small></a>
                     <a href="{{ route('site.home').'#projects' }}">团队项目</a>
                     <a href="{{ route('site.home').'#updates' }}">研究笔记</a>
                 </div>
             </details>
-            <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于猎风</a>
             @else
             <a href="{{ route('site.home') }}" data-nav-item="home" class="{{ $isHome ? 'is-active' : '' }}">{{ __('front.nav.home') }}</a>
             <a href="{{ route('site.home').'#platform' }}">平台</a>
@@ -88,7 +88,7 @@
                 <i data-lucide="search" aria-hidden="true"></i>
             </button>
             @if($siteName === '猎风 GEO')
-                <a href="{{ route('site.home').'#contact' }}" class="lf-header-contact">讨论项目 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                <a href="{{ route('site.lead-forms.show', 'liefeng-ai-diagnostic') }}" class="lf-header-contact">申请品牌诊断 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
                 <a href="{{ route('admin.entry') }}" class="ent-header__repository lf-admin-entry" aria-label="进入管理后台"><i data-lucide="lock-keyhole" aria-hidden="true"></i><span>管理后台</span></a>
             @else
                 <a href="{{ $repositoryUrl }}" class="ent-header__repository" target="_blank" rel="noopener noreferrer"><i data-lucide="code-2" aria-hidden="true"></i><span>开源仓库</span></a>
@@ -124,6 +124,7 @@
         <div class="ent-shell ent-mobile-nav__inner">
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}">首页</a>
+            <a href="{{ route('site.lead-forms.show', 'liefeng-ai-diagnostic') }}">申请 AI 品牌诊断</a>
             <details class="lf-mobile-group" {{ request()->routeIs('site.liefeng.fde', 'site.liefeng.solutions') ? 'open' : '' }}>
                 <summary>服务与方案</summary>
                 <div><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a></div>
@@ -133,12 +134,11 @@
                 <summary>企业 Skills 定制</summary>
                 <div><a href="{{ route('site.liefeng.skills') }}">定制服务</a><a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能</a><a href="{{ route('site.liefeng.atlas').'#how' }}">如何使用</a><a href="{{ route('site.liefeng.atlas').'#about' }}">关于项目</a></div>
             </details>
-            <details class="lf-mobile-group">
-                <summary>研究与实践</summary>
-                <div><a href="{{ route('site.home').'#capabilities' }}">能力图谱</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a></div>
+            <details class="lf-mobile-group" {{ request()->routeIs('site.about') ? 'open' : '' }}>
+                <summary>团队与实践</summary>
+                <div><a href="{{ route('site.about') }}">认识猎风</a><a href="{{ route('site.home').'#capabilities' }}">能力图谱</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a></div>
             </details>
-            <a href="{{ route('site.about') }}" class="{{ request()->routeIs('site.about') ? 'is-active' : '' }}">关于猎风</a>
-            <a href="{{ route('site.home').'#contact' }}">讨论项目</a>
+            <a href="{{ route('site.home').'#contact' }}">联系团队</a>
             <a href="{{ route('admin.entry') }}">管理后台</a>
             @else
             <a href="{{ route('site.home') }}" data-nav-item="home" class="{{ $isHome ? 'is-active' : '' }}">{{ __('front.nav.home') }}</a>

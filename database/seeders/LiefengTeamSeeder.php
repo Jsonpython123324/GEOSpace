@@ -54,6 +54,8 @@ class LiefengTeamSeeder extends Seeder
                 ]
             );
 
+            $this->call(LiefengDiagnosticFormSeeder::class);
+
             foreach ($this->articles() as $slug => $data) {
                 $category = Category::query()->where('slug', $data['category'])->firstOrFail();
                 Article::query()->withTrashed()->firstOrCreate(

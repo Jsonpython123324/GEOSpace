@@ -28,9 +28,14 @@ class LeadFormController extends Controller
         $map = SiteSettingsBag::all();
         $siteTitle = (string) ($map['site_name'] ?? config('geoflow.site_name', config('app.name')));
         $siteDescription = (string) ($map['site_description'] ?? config('geoflow.site_description', ''));
-        $pageTitle = $leadForm->name.' - '.$siteTitle;
+        $isLiefengDiagnostic = $slug === 'liefeng-ai-diagnostic' && $siteTitle === '猎风 GEO';
+        $pageTitle = $isLiefengDiagnostic ? '申请 AI 品牌诊断 - 猎风 GEO' : $leadForm->name.' - '.$siteTitle;
 
-        return view('site.lead-forms.show', [
+        $view = $isLiefengDiagnostic
+            ? 'theme.geoflow-template-21-enterprise-signature.liefeng-diagnostic'
+            : 'site.lead-forms.show';
+
+        return view($view, [
             'leadForm' => $leadForm,
             'siteTitle' => $siteTitle,
             'siteDescription' => $siteDescription,

@@ -40,7 +40,7 @@
             <p class="lf-hero__statement">让每一次引用，都有依据。</p>
             <p class="lf-lead">一个品牌被 AI 提及时，答案从哪里来？猎风把用户真实提问、企业可核实的事实与公开内容连接起来，让团队知道该回答什么、依据是什么、发布后怎样修正。</p>
             <div class="lf-actions">
-                <a class="lf-button lf-button--solid" href="#contact">讨论你的品牌 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                <a class="lf-button lf-button--solid" href="{{ route('site.lead-forms.show', 'liefeng-ai-diagnostic') }}">申请 AI 品牌诊断 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
                 <a class="lf-button lf-button--outline" href="#services">探索服务路径 <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
             </div>
             <p class="lf-hero__note"><span aria-hidden="true">✳</span> 以可核实的信息为基础，不承诺特定模型的固定排名。</p>
@@ -52,6 +52,23 @@
 </section>
 
 <div class="lf-ticker" aria-label="猎风 GEO 工作链路"><div class="lf-ticker__track" aria-hidden="true"><span>品牌事实 <b>✳</b> 问题地图 <b>✳</b> 知识工程 <b>✳</b> 人工审核 <b>✳</b> 可信分发 <b>✳</b> 持续复盘 <b>✳</b></span><span>品牌事实 <b>✳</b> 问题地图 <b>✳</b> 知识工程 <b>✳</b> 人工审核 <b>✳</b> 可信分发 <b>✳</b> 持续复盘 <b>✳</b></span></div></div>
+
+<section class="lf-diagnostic" id="diagnostic" aria-labelledby="lf-diagnostic-title">
+    <div class="ent-shell lf-diagnostic__grid">
+        <div class="lf-diagnostic__copy">
+            <span class="lf-diagnostic__eyebrow">AI BRAND DIAGNOSTIC / 01</span>
+            <h2 id="lf-diagnostic-title">先看 AI 如何回答，<br><em>再决定品牌怎么行动。</em></h2>
+            <p>从你的品牌和真实客户问题出发，观察 AI 回答中的提及、表述与引用，再决定哪些信息需要补齐。</p>
+            <a class="lf-diagnostic__action" href="{{ route('site.lead-forms.show', 'liefeng-ai-diagnostic') }}">即刻申请 AI 品牌诊断 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <small>提交需求后由猎风团队核对诊断范围；此入口不会即时生成报告。</small>
+        </div>
+        <div class="lf-diagnostic__sequence" aria-label="品牌诊断步骤">
+            <div><span>01 / INPUT</span><strong>品牌与客户问题</strong><p>提供品牌名称、官网和客户可能向 AI 提出的真实问题。</p></div>
+            <div><span>02 / OBSERVE</span><strong>回答与来源</strong><p>对照固定问题，记录品牌提及、描述准确性和引用来源。</p></div>
+            <div><span>03 / PRIORITIZE</span><strong>优先行动</strong><p>判断先补事实、改页面，还是调整内容与分发路径。</p></div>
+        </div>
+    </div>
+</section>
 
 <section class="lf-statement">
     <div class="ent-shell lf-statement__inner">

@@ -52,9 +52,9 @@
                 </label>
 
                 @if($type === 'textarea')
-                    <textarea id="{{ $fieldId }}" name="{{ $name }}" rows="4" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">{{ old($name) }}</textarea>
+                    <textarea id="{{ $fieldId }}" name="{{ $name }}" rows="4" @if($field['required']) required @endif class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">{{ old($name) }}</textarea>
                 @elseif($type === 'select')
-                    <select id="{{ $fieldId }}" name="{{ $name }}" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">
+                    <select id="{{ $fieldId }}" name="{{ $name }}" @if($field['required']) required @endif class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">
                         <option value="">{{ __('site.lead_forms.select_placeholder') }}</option>
                         @foreach ($field['options'] as $option)
                             <option value="{{ $option }}" @selected(old($name) === $option)>{{ $option }}</option>
@@ -62,11 +62,11 @@
                     </select>
                 @elseif($type === 'checkbox')
                     <label class="inline-flex items-start gap-2 text-sm text-gray-700">
-                        <input type="checkbox" id="{{ $fieldId }}" name="{{ $name }}" value="1" @checked((bool) old($name)) class="mt-0.5 rounded border-gray-300 text-gray-900 focus:ring-gray-900">
+                        <input type="checkbox" id="{{ $fieldId }}" name="{{ $name }}" value="1" @checked((bool) old($name)) @if($field['required']) required @endif class="mt-0.5 rounded border-gray-300 text-gray-900 focus:ring-gray-900">
                         <span>{{ $field['options'][0] ?? $field['label'] }}</span>
                     </label>
                 @else
-                    <input id="{{ $fieldId }}" type="{{ $type === 'email' ? 'email' : ($type === 'phone' ? 'tel' : 'text') }}" name="{{ $name }}" value="{{ old($name) }}" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">
+                    <input id="{{ $fieldId }}" type="{{ $type === 'email' ? 'email' : ($type === 'phone' ? 'tel' : 'text') }}" name="{{ $name }}" value="{{ old($name) }}" @if($field['required']) required @endif class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm shadow-sm focus:border-gray-900 focus:ring-gray-900">
                 @endif
 
                 @error($name)
