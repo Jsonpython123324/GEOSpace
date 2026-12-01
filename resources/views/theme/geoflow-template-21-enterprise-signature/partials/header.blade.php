@@ -38,15 +38,23 @@
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}" class="{{ $isHome ? 'is-active' : '' }}">首页</a>
             <details class="lf-nav-group" data-lf-nav-group>
-                <summary class="{{ request()->routeIs('site.liefeng.fde', 'site.liefeng.skills', 'site.liefeng.solutions') ? 'is-active' : '' }}">服务与方案 <span aria-hidden="true">⌄</span></summary>
+                <summary class="{{ request()->routeIs('site.liefeng.fde', 'site.liefeng.solutions') ? 'is-active' : '' }}">服务与方案 <span aria-hidden="true">⌄</span></summary>
                 <div class="lf-nav-group__menu">
                     <a href="{{ route('site.home').'#services' }}">合作方式 <small>从当前问题选择起点</small></a>
                     <a href="{{ route('site.liefeng.solutions') }}" class="{{ request()->routeIs('site.liefeng.solutions') ? 'is-active' : '' }}">GEO 解决方案 <small>让品牌进入可信答案</small></a>
                     <a href="{{ route('site.liefeng.fde') }}" class="{{ request()->routeIs('site.liefeng.fde') ? 'is-active' : '' }}">FDE 联合实施</a>
-                    <a href="{{ route('site.liefeng.skills') }}" class="{{ request()->routeIs('site.liefeng.skills') ? 'is-active' : '' }}">定制企业 Skills</a>
                 </div>
             </details>
             <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">GEOSpace</a>
+            <details class="lf-nav-group" data-lf-nav-group>
+                <summary class="{{ request()->routeIs('site.liefeng.skills', 'site.liefeng.atlas') ? 'is-active' : '' }}">企业 Skills 定制 <span aria-hidden="true">⌄</span></summary>
+                <div class="lf-nav-group__menu">
+                    <a href="{{ route('site.liefeng.skills') }}" class="{{ request()->routeIs('site.liefeng.skills') ? 'is-active' : '' }}">定制服务 <small>把企业方法变成 AI 能力</small></a>
+                    <a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能 <small>搜索、筛选与收藏</small></a>
+                    <a href="{{ route('site.liefeng.atlas').'#how' }}">如何使用 <small>从发现到安装</small></a>
+                    <a href="{{ route('site.liefeng.atlas').'#about' }}">关于项目 <small>来源与数据说明</small></a>
+                </div>
+            </details>
             <details class="lf-nav-group" data-lf-nav-group>
                 <summary>研究与实践 <span aria-hidden="true">⌄</span></summary>
                 <div class="lf-nav-group__menu">
@@ -116,11 +124,15 @@
         <div class="ent-shell ent-mobile-nav__inner">
             @if($siteName === '猎风 GEO')
             <a href="{{ route('site.home') }}">首页</a>
-            <details class="lf-mobile-group" {{ request()->routeIs('site.liefeng.fde', 'site.liefeng.skills', 'site.liefeng.solutions') ? 'open' : '' }}>
+            <details class="lf-mobile-group" {{ request()->routeIs('site.liefeng.fde', 'site.liefeng.solutions') ? 'open' : '' }}>
                 <summary>服务与方案</summary>
-                <div><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a><a href="{{ route('site.liefeng.skills') }}">定制企业 Skills</a></div>
+                <div><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a></div>
             </details>
             <a href="{{ route('site.liefeng.systems') }}" class="{{ request()->routeIs('site.liefeng.systems') ? 'is-active' : '' }}">GEOSpace</a>
+            <details class="lf-mobile-group" {{ request()->routeIs('site.liefeng.skills', 'site.liefeng.atlas') ? 'open' : '' }}>
+                <summary>企业 Skills 定制</summary>
+                <div><a href="{{ route('site.liefeng.skills') }}">定制服务</a><a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能</a><a href="{{ route('site.liefeng.atlas').'#how' }}">如何使用</a><a href="{{ route('site.liefeng.atlas').'#about' }}">关于项目</a></div>
+            </details>
             <details class="lf-mobile-group">
                 <summary>研究与实践</summary>
                 <div><a href="{{ route('site.home').'#capabilities' }}">能力图谱</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a></div>

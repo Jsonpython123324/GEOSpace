@@ -104,6 +104,7 @@ Route::middleware(['site.locale', 'site.view_log'])->group(function (): void {
     Route::get('/about', [AboutController::class, 'index'])->name('site.about');
     Route::get('/fde', [LiefengPageController::class, 'fde'])->name('site.liefeng.fde');
     Route::get('/fde/enterprise-skills', [LiefengPageController::class, 'skills'])->name('site.liefeng.skills');
+    Route::get('/fde/enterprise-skills/atlas', [LiefengPageController::class, 'atlas'])->name('site.liefeng.atlas');
     Route::get('/intelligent-systems', [LiefengPageController::class, 'systems'])->name('site.liefeng.systems');
     Route::get('/solutions', [LiefengPageController::class, 'solutions'])->name('site.liefeng.solutions');
     Route::get('/robots.txt', [SiteDiscoveryController::class, 'robots'])->name('site.robots');

@@ -21,7 +21,7 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('id="capabilities"', false)
             ->assertSee('data-lf-atlas-search', false)
             ->assertSee('找到下一项')
-            ->assertSee('团队成员访问 Skill Atlas')
+            ->assertSee('打开 Skill Atlas')
             ->assertSee('liefeng-studio.css', false)
             ->assertSee('data-lf-nav-group', false)
             ->assertSee('服务与方案')
@@ -31,6 +31,10 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('三种合作方式')
             ->assertSee('lf-service-ledger', false)
             ->assertSee('定制企业 Skills')
+            ->assertSee('企业 Skills 定制')
+            ->assertSee('href="'.route('site.liefeng.atlas').'#explore"', false)
+            ->assertSee('href="'.route('site.liefeng.atlas').'#how"', false)
+            ->assertSee('href="'.route('site.liefeng.atlas').'#about"', false)
             ->assertSee('href="'.route('site.liefeng.skills').'"', false)
             ->assertSee('href="'.route('site.home').'#capabilities"', false);
 
@@ -54,6 +58,7 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('先从三个具体场景开始。')
             ->assertSee('谈谈你的业务任务，')
             ->assertSee('任务清单与适用边界')
+            ->assertSee('先看开源技能，再设计企业专属能力。')
             ->assertSee('不会自动改变公开大模型的训练内容');
 
         $this->get(route('site.liefeng.systems'))
@@ -74,7 +79,7 @@ class LiefengOfferPagesTest extends TestCase
             ->assertSee('一条内容，先过三个问题。')
             ->assertSee('我们先在自己的项目里实践。');
 
-        foreach (['/fde', '/fde/enterprise-skills', '/intelligent-systems', '/solutions'] as $path) {
+        foreach (['/fde', '/fde/enterprise-skills', '/fde/enterprise-skills/atlas', '/intelligent-systems', '/solutions'] as $path) {
             $this->get(route('site.sitemap.text'))->assertSee($path);
             $this->get(route('site.llms'))->assertSee($path);
             $this->get(route('site.sitemap'))->assertSee($path);
@@ -83,11 +88,33 @@ class LiefengOfferPagesTest extends TestCase
         $this->get(route('site.liefeng.sitemap'))->assertOk()->assertSee('/fde');
     }
 
+    public function test_skill_atlas_is_available_as_a_complete_first_party_page(): void
+    {
+        $this->activateLiefeng();
+
+        $this->get(route('site.liefeng.atlas'))
+            ->assertOk()
+            ->assertSee('探索技能 · Skill Atlas · 猎风 GEO')
+            ->assertSee('id="explore"', false)
+            ->assertSee('id="how"', false)
+            ->assertSee('id="about"', false)
+            ->assertSee('id="skillDialog"', false)
+            ->assertSee('data-catalog-url="'.asset('assets/liefeng/skill-atlas/skills.json').'"', false)
+            ->assertSee('anbeime/skill')
+            ->assertSee('CC BY-NC 4.0');
+
+        $catalog = json_decode(file_get_contents(public_path('assets/liefeng/skill-atlas/skills.json')), true);
+
+        $this->assertCount(354, $catalog['skills']);
+        $this->assertSame('CC BY-NC 4.0', $catalog['source_license']);
+    }
+
     public function test_service_pages_are_not_exposed_for_other_site_names(): void
     {
         $this->get(route('site.home'))->assertOk()->assertDontSee('data-lf-atlas-search', false);
         $this->get(route('site.liefeng.fde'))->assertNotFound();
         $this->get(route('site.liefeng.skills'))->assertNotFound();
+        $this->get(route('site.liefeng.atlas'))->assertNotFound();
         $this->get(route('site.liefeng.systems'))->assertNotFound();
         $this->get(route('site.liefeng.solutions'))->assertNotFound();
         $this->get(route('site.liefeng.sitemap'))->assertNotFound();

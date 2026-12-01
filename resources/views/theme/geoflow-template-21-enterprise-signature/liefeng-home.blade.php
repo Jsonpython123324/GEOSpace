@@ -96,7 +96,7 @@
         </div>
         <div class="lf-card-grid lf-card-grid--three">
             <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 01</span><span class="lf-status">团队工作台</span></div><h3>GEOSpace</h3><p>把品牌资料、模型辅助、人工审核、站点发布与记录连接起来，检验一条内容工作流能否持续运行。</p><a href="{{ route('site.liefeng.systems') }}">了解系统链路 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
-            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">团队内部</span></div><h3>Skill Atlas</h3><p>用于发现和研究 Agent Skills 的团队资源。当前需要团队帐号登录，公开页面展示的是猎风自己的服务能力。</p><a href="https://skill-atlas-anbeime-20261130.qweq2323.chatgpt.site/#explore" target="_blank" rel="noopener noreferrer">团队成员访问 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
+            <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 02</span><span class="lf-status">站内可用</span></div><h3>Skill Atlas</h3><p>在站内探索 Agent Skills：按任务搜索、筛选、收藏，查看详情并追溯原始项目。</p><a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
             <article class="lf-project"><div class="lf-project__top"><span>PROJECT / 03</span><span class="lf-status">持续建设</span></div><h3>猎风 GEO 服务站</h3><p>将服务边界、方法、研究笔记和咨询入口放到同一个公开站点，持续校对自己的品牌表达。</p><a href="{{ route('site.about') }}">认识猎风 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></article>
         </div>
     </div>

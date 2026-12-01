@@ -45,6 +45,6 @@
     @include('theme.geoflow-template-21-enterprise-signature.partials.footer')
     @stack('scripts')
     <script src="{{ asset('assets/js/main.js') }}"></script>
-    <script src="{{ asset('themes/geoflow-template-21-enterprise-signature/theme.js') }}" defer></script>
+    <script src="{{ asset('themes/geoflow-template-21-enterprise-signature/theme.js') }}?v=20261201b" defer></script>
 </body>
 </html>

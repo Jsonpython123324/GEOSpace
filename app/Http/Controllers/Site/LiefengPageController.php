@@ -37,6 +37,13 @@ class LiefengPageController extends Controller
         return $this->render('skills');
     }
 
+    public function atlas(): View
+    {
+        abort_unless(SiteSettingsBag::get('site_name', '') === '猎风 GEO', 404);
+
+        return view('theme.geoflow-template-21-enterprise-signature.liefeng-skill-atlas');
+    }
+
     public function systems(): View
     {
         return $this->render('systems');

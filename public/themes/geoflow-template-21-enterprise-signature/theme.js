@@ -62,6 +62,12 @@
             link.addEventListener('click', closeMenu);
         });
 
+        window.matchMedia('(min-width: 961px)').addEventListener('change', (event) => {
+            if (event.matches) {
+                closeMenu();
+            }
+        });
+
         searchOpen?.addEventListener('click', () => {
             if (!searchPanel) {
                 return;

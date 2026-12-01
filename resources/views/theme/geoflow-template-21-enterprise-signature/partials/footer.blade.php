@@ -6,8 +6,8 @@
             <p>围绕可被核实的品牌信息，建设更容易被 AI 发现、理解与引用的内容资产。</p>
         </div>
         <div class="lf-footer__links">
-            <div><h3>服务与方案</h3><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a><a href="{{ route('site.liefeng.skills') }}">定制企业 Skills</a></div>
-            <div><h3>产品与研究</h3><a href="{{ route('site.liefeng.systems') }}">GEOSpace</a><a href="{{ route('site.home').'#capabilities' }}">能力图谱</a><a href="{{ route('site.home').'#projects' }}">团队项目</a><a href="{{ route('site.home').'#updates' }}">研究笔记</a></div>
+            <div><h3>服务与方案</h3><a href="{{ route('site.home').'#services' }}">合作方式</a><a href="{{ route('site.liefeng.solutions') }}">GEO 解决方案</a><a href="{{ route('site.liefeng.fde') }}">FDE 联合实施</a></div>
+            <div><h3>企业 Skills 定制</h3><a href="{{ route('site.liefeng.skills') }}">定制服务</a><a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能</a><a href="{{ route('site.liefeng.atlas').'#how' }}">如何使用</a><a href="{{ route('site.liefeng.atlas').'#about' }}">关于项目</a></div>
             <div><h3>猎风团队</h3><a href="{{ route('site.about') }}">关于猎风</a><a href="{{ route('site.home').'#contact' }}">讨论项目</a></div>
         </div>
         @include('site.partials.friend-links')

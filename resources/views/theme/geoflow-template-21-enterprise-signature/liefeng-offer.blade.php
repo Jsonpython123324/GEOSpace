@@ -162,6 +162,12 @@
                 </div>
             </div>
         </section>
+        <aside class="lf-offer__skills-link" aria-labelledby="lf-skills-atlas-title">
+            <div class="ent-shell lf-offer__skills-link-inner">
+                <div><span class="lf-kicker">SKILL ATLAS / EXPLORE</span><h2 id="lf-skills-atlas-title">先看开源技能，再设计企业专属能力。</h2><p>Skill Atlas 已接入站内，可搜索、筛选、收藏技能并查看原始项目；定制服务从企业真实任务出发。</p></div>
+                <a href="{{ route('site.liefeng.atlas').'#explore' }}">探索技能 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+        </aside>
     @endif
 
     <section class="lf-offer__output">

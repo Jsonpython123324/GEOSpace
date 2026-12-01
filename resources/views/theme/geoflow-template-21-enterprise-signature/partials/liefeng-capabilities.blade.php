@@ -44,8 +44,8 @@
         <div class="lf-atlas__empty" data-lf-atlas-empty hidden><strong>没有找到匹配的能力</strong><p>试试其他关键词，或清除当前筛选。</p><button type="button" data-lf-atlas-empty-reset>查看全部能力</button></div>
 
         <aside class="lf-atlas__bridge ent-reveal" aria-labelledby="lf-atlas-bridge-title">
-            <div><span class="lf-kicker">TEAM LAB / SKILL ATLAS</span><h3 id="lf-atlas-bridge-title">从 GEO 工作流，继续探索 AI Skills。</h3><p>团队的 Skill Atlas 用于发现和研究 Agent Skills。这里展示猎风自己的 GEO 能力；外部技能库由团队独立维护，目前需要团队帐号登录。</p></div>
-            <a href="https://skill-atlas-anbeime-20261130.qweq2323.chatgpt.site/#explore" target="_blank" rel="noopener noreferrer">团队成员访问 Skill Atlas</a>
+            <div><span class="lf-kicker">TEAM LAB / SKILL ATLAS</span><h3 id="lf-atlas-bridge-title">从 GEO 工作流，继续探索 AI Skills。</h3><p>在 Skill Atlas 中搜索、筛选并收藏开源技能，打开详情后可追溯原始项目；企业任务也可以进一步讨论定制方案。</p></div>
+            <a href="{{ route('site.liefeng.atlas').'#explore' }}">打开 Skill Atlas</a>
         </aside>
     </div>
 </section>
