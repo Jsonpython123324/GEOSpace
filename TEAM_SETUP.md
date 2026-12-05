@@ -4,7 +4,7 @@
 
 ## 首次安装
 
-1. 获得仓库访问权限后，运行 `git clone git@github.com:Jsonpython123324/GEOSpace.git`，或从[团队私有仓库](https://github.com/Jsonpython123324/GEOSpace)页面复制 HTTPS 克隆地址。
+1. 运行 `git clone https://github.com/Jsonpython123324/GEOSpace.git`。仓库已公开，克隆和拉取无需登录 GitHub；已配置 SSH 的成员也可使用 `git clone git@github.com:Jsonpython123324/GEOSpace.git`。
 2. 在项目目录运行 `cp .env.example .env`。启动前设置 `.env` 中的 `APP_URL`、`APP_PORT`、`GEOFLOW_ADMIN_EMAIL`、`GEOFLOW_ADMIN_PASSWORD` 和 `DB_PASSWORD`。管理员密码请使用独立的强密码。
 3. 运行 `docker compose up -d --build`，等待 `app`、`web`、`postgres` 和 `redis` 正常启动。
 4. 运行 `docker compose exec -T app php artisan db:seed --class=LiefengTeamSeeder --force`。此命令设置猎风品牌和主题，并创建团队作者、三个分类、四篇文章、服务咨询表和 AI 品牌诊断申请表；再次执行不会复制文章或表单，但会刷新品牌设置。
@@ -21,6 +21,6 @@
 
 ## 仓库协作
 
-仓库所有者需要在 GitHub 的仓库设置中为成员授予访问权限。成员克隆后在自己的分支提交，经过代码检查再合并；勿提交 `.env`、数据库目录、个人二维码或咨询记录。
+任何人都可以克隆和拉取公开仓库。需要向仓库推送代码的成员仍须由仓库所有者授予写入权限；成员在自己的分支提交，经过代码检查再合并。勿提交 `.env`、数据库目录、个人二维码或咨询记录。
 
 底层项目遵循仓库中的 [AGPL-3.0 许可证](LICENSE)。保留许可证与上游版权信息；如将修改后的服务提供给外部用户，还需按许可证处理对应源码的提供方式。
